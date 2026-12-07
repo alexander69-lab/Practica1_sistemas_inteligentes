@@ -1,0 +1,199 @@
+
+--- Nuevo entrenamiento ---
+
+============================================================
+[*] INICIANDO ENTRENAMIENTO (MushroomRL Core): Q-Learning (Tabular, Reinicio))
+Paso: 1000 | Recompensa episodio: -100.00
+Paso: 2000 | Recompensa episodio: -200.00
+Fin episodio 1 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 3000 | Recompensa episodio: -100.00
+Paso: 4000 | Recompensa episodio: -200.00
+Fin episodio 2 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 5000 | Recompensa episodio: -100.00
+Paso: 6000 | Recompensa episodio: -200.00
+Fin episodio 3 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 7000 | Recompensa episodio: -100.00
+Paso: 8000 | Recompensa episodio: -200.00
+Fin episodio 4 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 9000 | Recompensa episodio: -100.00
+Paso: 10000 | Recompensa episodio: -200.00
+Fin episodio 5 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 11000 | Recompensa episodio: -100.00
+Paso: 12000 | Recompensa episodio: -200.00
+Fin episodio 6 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 13000 | Recompensa episodio: -100.00
+Paso: 14000 | Recompensa episodio: -200.00
+Fin episodio 7 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 8 | Pasos: 241 | Recompensa total: -124.10
+Fin episodio 9 | Pasos: 129 | Recompensa total: -112.90
+Paso: 15000 | Recompensa episodio: -63.00
+Paso: 16000 | Recompensa episodio: -163.00
+Fin episodio 10 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 17000 | Recompensa episodio: -63.00
+Fin episodio 11 | Pasos: 788 | Recompensa total: -178.80
+Paso: 18000 | Recompensa episodio: -84.20
+Fin episodio 12 | Pasos: 1163 | Recompensa total: -216.30
+Fin episodio 13 | Pasos: 156 | Recompensa total: -115.60
+Paso: 19000 | Recompensa episodio: -52.30
+Paso: 20000 | Recompensa episodio: -152.30
+Fin episodio 14 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 21000 | Recompensa episodio: -52.30
+Paso: 22000 | Recompensa episodio: -152.30
+Fin episodio 15 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 23000 | Recompensa episodio: -52.30
+Fin episodio 16 | Pasos: 1368 | Recompensa total: -236.80
+Paso: 24000 | Recompensa episodio: -15.50
+Paso: 25000 | Recompensa episodio: -115.50
+Fin episodio 17 | Pasos: 1253 | Recompensa total: -225.30
+Paso: 26000 | Recompensa episodio: -90.20
+Paso: 27000 | Recompensa episodio: -190.20
+Fin episodio 18 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 28000 | Recompensa episodio: -90.20
+Paso: 29000 | Recompensa episodio: -190.20
+Fin episodio 19 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 30000 | Recompensa episodio: -90.20
+Paso: 31000 | Recompensa episodio: -190.20
+Fin episodio 20 | Pasos: 1966 | Recompensa total: -296.60
+Paso: 32000 | Recompensa episodio: -93.60
+Fin episodio 21 | Pasos: 1524 | Recompensa total: -252.40
+Paso: 33000 | Recompensa episodio: -41.20
+Fin episodio 22 | Pasos: 1041 | Recompensa total: -204.10
+Paso: 34000 | Recompensa episodio: -37.10
+Fin episodio 23 | Pasos: 1194 | Recompensa total: -219.40
+Paso: 35000 | Recompensa episodio: -17.70
+Paso: 36000 | Recompensa episodio: -117.70
+Fin episodio 24 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 37000 | Recompensa episodio: -17.70
+Paso: 38000 | Recompensa episodio: -117.70
+Fin episodio 25 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 39000 | Recompensa episodio: -17.70
+Paso: 40000 | Recompensa episodio: -117.70
+Fin episodio 26 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 41000 | Recompensa episodio: -17.70
+Fin episodio 27 | Pasos: 969 | Recompensa total: -196.90
+Paso: 42000 | Recompensa episodio: -20.80
+Fin episodio 28 | Pasos: 686 | Recompensa total: -168.60
+Fin episodio 29 | Pasos: 88 | Recompensa total: -108.80
+Paso: 43000 | Recompensa episodio: -43.40
+Paso: 44000 | Recompensa episodio: -143.40
+Fin episodio 30 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 45000 | Recompensa episodio: -43.40
+Paso: 46000 | Recompensa episodio: -143.40
+Fin episodio 31 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 32 | Pasos: 231 | Recompensa total: -123.10
+Paso: 47000 | Recompensa episodio: -20.30
+Paso: 48000 | Recompensa episodio: -120.30
+Fin episodio 33 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 34 | Pasos: 81 | Recompensa total: -108.10
+Fin episodio 35 | Pasos: 71 | Recompensa total: -107.10
+Paso: 49000 | Recompensa episodio: -5.10
+Fin episodio 36 | Pasos: 74 | Recompensa total: -107.40
+Paso: 50000 | Recompensa episodio: -97.70
+Paso: 51000 | Recompensa episodio: -197.70
+Fin episodio 37 | Pasos: 1983 | Recompensa total: -298.30
+Fin episodio 38 | Pasos: 74 | Recompensa total: -107.40
+Fin episodio 39 | Pasos: 76 | Recompensa total: -107.60
+Paso: 52000 | Recompensa episodio: -84.40
+Paso: 53000 | Recompensa episodio: -184.40
+Fin episodio 40 | Pasos: 1915 | Recompensa total: -291.50
+Paso: 54000 | Recompensa episodio: -92.90
+Paso: 55000 | Recompensa episodio: -192.90
+Fin episodio 41 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 56000 | Recompensa episodio: -92.90
+Paso: 57000 | Recompensa episodio: -192.90
+Fin episodio 42 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 43 | Pasos: 603 | Recompensa total: -160.30
+Paso: 58000 | Recompensa episodio: -32.60
+Paso: 59000 | Recompensa episodio: -132.60
+Fin episodio 44 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 60000 | Recompensa episodio: -32.60
+Paso: 61000 | Recompensa episodio: -132.60
+Fin episodio 45 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 46 | Pasos: 77 | Recompensa total: -107.70
+Fin episodio 47 | Pasos: 73 | Recompensa total: -107.30
+Fin episodio 48 | Pasos: 75 | Recompensa total: -107.50
+Fin episodio 49 | Pasos: 59 | Recompensa total: -105.90
+Paso: 62000 | Recompensa episodio: -4.20
+Fin episodio 50 | Pasos: 68 | Recompensa total: -106.80
+Fin episodio 51 | Pasos: 70 | Recompensa total: -107.00
+Paso: 63000 | Recompensa episodio: -90.40
+Paso: 64000 | Recompensa episodio: -190.40
+Fin episodio 52 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 65000 | Recompensa episodio: -90.40
+Paso: 66000 | Recompensa episodio: -190.40
+Fin episodio 53 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 54 | Pasos: 114 | Recompensa total: -111.40
+Fin episodio 55 | Pasos: 203 | Recompensa total: -120.30
+Fin episodio 56 | Pasos: 107 | Recompensa total: -110.70
+Fin episodio 57 | Pasos: 91 | Recompensa total: -109.10
+Fin episodio 58 | Pasos: 109 | Recompensa total: -110.90
+Fin episodio 59 | Pasos: 105 | Recompensa total: -110.50
+Fin episodio 60 | Pasos: 96 | Recompensa total: -109.60
+Paso: 67000 | Recompensa episodio: -7.90
+Fin episodio 61 | Pasos: 106 | Recompensa total: -110.60
+Fin episodio 62 | Pasos: 113 | Recompensa total: -111.30
+Paso: 68000 | Recompensa episodio: -86.00
+Paso: 69000 | Recompensa episodio: -186.00
+Fin episodio 63 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 64 | Pasos: 111 | Recompensa total: -111.10
+Fin episodio 65 | Pasos: 127 | Recompensa total: -112.70
+Paso: 70000 | Recompensa episodio: -62.20
+Paso: 71000 | Recompensa episodio: -162.20
+Fin episodio 66 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 72000 | Recompensa episodio: -62.20
+Paso: 73000 | Recompensa episodio: -162.20
+Fin episodio 67 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 74000 | Recompensa episodio: -62.20
+Paso: 75000 | Recompensa episodio: -162.20
+Fin episodio 68 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 76000 | Recompensa episodio: -62.20
+Paso: 77000 | Recompensa episodio: -162.20
+Fin episodio 69 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 78000 | Recompensa episodio: -62.20
+Paso: 79000 | Recompensa episodio: -162.20
+Fin episodio 70 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 80000 | Recompensa episodio: -62.20
+Paso: 81000 | Recompensa episodio: -162.20
+Fin episodio 71 | Pasos: 1863 | Recompensa total: -286.30
+Paso: 82000 | Recompensa episodio: -75.90
+Paso: 83000 | Recompensa episodio: -175.90
+Fin episodio 72 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 73 | Pasos: 172 | Recompensa total: -117.20
+Paso: 84000 | Recompensa episodio: -58.70
+Paso: 85000 | Recompensa episodio: -158.70
+Fin episodio 74 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 86000 | Recompensa episodio: -58.70
+Paso: 87000 | Recompensa episodio: -158.70
+Fin episodio 75 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 76 | Pasos: 109 | Recompensa total: -110.90
+Fin episodio 77 | Pasos: 119 | Recompensa total: -111.90
+Fin episodio 78 | Pasos: 98 | Recompensa total: -109.80
+Fin episodio 79 | Pasos: 116 | Recompensa total: -111.60
+Fin episodio 80 | Pasos: 135 | Recompensa total: -113.50
+Paso: 88000 | Recompensa episodio: -1.00
+Fin episodio 81 | Pasos: 125 | Recompensa total: -112.50
+Fin episodio 82 | Pasos: 107 | Recompensa total: -110.70
+Fin episodio 83 | Pasos: 108 | Recompensa total: -110.80
+Paso: 89000 | Recompensa episodio: -67.00
+Paso: 90000 | Recompensa episodio: -167.00
+Fin episodio 84 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 91000 | Recompensa episodio: -67.00
+Paso: 92000 | Recompensa episodio: -167.00
+Fin episodio 85 | Pasos: 2000 | Recompensa total: -200.00
+Paso: 93000 | Recompensa episodio: -67.00
+Paso: 94000 | Recompensa episodio: -167.00
+Fin episodio 86 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 87 | Pasos: 117 | Recompensa total: -111.70
+Fin episodio 88 | Pasos: 110 | Recompensa total: -111.00
+Fin episodio 89 | Pasos: 107 | Recompensa total: -110.70
+Paso: 95000 | Recompensa episodio: -33.60
+Paso: 96000 | Recompensa episodio: -133.60
+Fin episodio 90 | Pasos: 2000 | Recompensa total: -200.00
+Fin episodio 91 | Pasos: 115 | Recompensa total: -111.50
+Fin episodio 92 | Pasos: 101 | Recompensa total: -110.10
+Paso: 97000 | Recompensa episodio: -12.00
+Paso: 98000 | Recompensa episodio: -112.00
+Fin episodio 93 | Pasos: 1675 | Recompensa total: -267.50
+Paso: 99000 | Recompensa episodio: -44.50
+Paso: 100000 | Recompensa episodio: -144.50
+[*] Entrenamiento finalizado y modelo guardado en C:\Users\Usuario\Desktop\RaceRL_SI\models\msh_q-learning_tab_reinicio.msh

@@ -1,0 +1,993 @@
+
+--- Nuevo entrenamiento ---
+
+============================================================
+[*] INICIANDO ENTRENAMIENTO (MushroomRL Core): Q-Learning (Tabular, Reinicio))
+Paso: 1000 | Epsilon: 0.299 | Recompensa episodio: -20.08
+Paso: 2000 | Epsilon: 0.299 | Recompensa episodio: -40.12
+Fin episodio 1 | Pasos: 2000 | Recompensa total: -40.12
+Paso: 3000 | Epsilon: 0.298 | Recompensa episodio: -20.10
+Paso: 4000 | Epsilon: 0.298 | Recompensa episodio: -40.17
+Fin episodio 2 | Pasos: 2000 | Recompensa total: -40.17
+Paso: 5000 | Epsilon: 0.297 | Recompensa episodio: -20.09
+Paso: 6000 | Epsilon: 0.297 | Recompensa episodio: -40.17
+Fin episodio 3 | Pasos: 2000 | Recompensa total: -40.17
+Paso: 7000 | Epsilon: 0.296 | Recompensa episodio: -20.05
+Paso: 8000 | Epsilon: 0.296 | Recompensa episodio: -40.13
+Fin episodio 4 | Pasos: 2000 | Recompensa total: -40.13
+Paso: 9000 | Epsilon: 0.295 | Recompensa episodio: -19.64
+Paso: 10000 | Epsilon: 0.295 | Recompensa episodio: -39.72
+Fin episodio 5 | Pasos: 2000 | Recompensa total: -39.72
+Paso: 11000 | Epsilon: 0.294 | Recompensa episodio: -20.05
+Paso: 12000 | Epsilon: 0.294 | Recompensa episodio: -40.13
+Fin episodio 6 | Pasos: 2000 | Recompensa total: -40.13
+Paso: 13000 | Epsilon: 0.293 | Recompensa episodio: -20.03
+Paso: 14000 | Epsilon: 0.293 | Recompensa episodio: -40.02
+Fin episodio 7 | Pasos: 2000 | Recompensa total: -40.02
+Paso: 15000 | Epsilon: 0.292 | Recompensa episodio: -20.03
+Paso: 16000 | Epsilon: 0.292 | Recompensa episodio: -40.03
+Fin episodio 8 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 17000 | Epsilon: 0.291 | Recompensa episodio: -20.03
+Paso: 18000 | Epsilon: 0.291 | Recompensa episodio: -40.08
+Fin episodio 9 | Pasos: 2000 | Recompensa total: -40.08
+Paso: 19000 | Epsilon: 0.290 | Recompensa episodio: -20.14
+Paso: 20000 | Epsilon: 0.290 | Recompensa episodio: -40.21
+Fin episodio 10 | Pasos: 2000 | Recompensa total: -40.21
+Paso: 21000 | Epsilon: 0.289 | Recompensa episodio: -20.11
+Paso: 22000 | Epsilon: 0.289 | Recompensa episodio: -40.20
+Fin episodio 11 | Pasos: 2000 | Recompensa total: -40.20
+Paso: 23000 | Epsilon: 0.288 | Recompensa episodio: -20.10
+Paso: 24000 | Epsilon: 0.288 | Recompensa episodio: -40.18
+Fin episodio 12 | Pasos: 2000 | Recompensa total: -40.18
+Paso: 25000 | Epsilon: 0.287 | Recompensa episodio: -20.11
+Paso: 26000 | Epsilon: 0.287 | Recompensa episodio: -40.21
+Fin episodio 13 | Pasos: 2000 | Recompensa total: -40.21
+Paso: 27000 | Epsilon: 0.286 | Recompensa episodio: -20.02
+Paso: 28000 | Epsilon: 0.286 | Recompensa episodio: -39.99
+Fin episodio 14 | Pasos: 2000 | Recompensa total: -39.99
+Paso: 29000 | Epsilon: 0.285 | Recompensa episodio: -20.03
+Fin episodio 15 | Pasos: 1564 | Recompensa total: -130.36
+Paso: 30000 | Epsilon: 0.285 | Recompensa episodio: -8.73
+Paso: 31000 | Epsilon: 0.284 | Recompensa episodio: -28.75
+Fin episodio 16 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 32000 | Epsilon: 0.284 | Recompensa episodio: -8.74
+Paso: 33000 | Epsilon: 0.283 | Recompensa episodio: -28.75
+Fin episodio 17 | Pasos: 2000 | Recompensa total: -40.05
+Paso: 34000 | Epsilon: 0.283 | Recompensa episodio: -8.77
+Paso: 35000 | Epsilon: 0.282 | Recompensa episodio: -28.84
+Fin episodio 18 | Pasos: 2000 | Recompensa total: -40.15
+Paso: 36000 | Epsilon: 0.282 | Recompensa episodio: -8.77
+Paso: 37000 | Epsilon: 0.281 | Recompensa episodio: -28.81
+Fin episodio 19 | Pasos: 2000 | Recompensa total: -40.14
+Paso: 38000 | Epsilon: 0.281 | Recompensa episodio: -8.75
+Paso: 39000 | Epsilon: 0.280 | Recompensa episodio: -28.82
+Fin episodio 20 | Pasos: 2000 | Recompensa total: -40.15
+Paso: 40000 | Epsilon: 0.280 | Recompensa episodio: -8.73
+Paso: 41000 | Epsilon: 0.279 | Recompensa episodio: -28.85
+Fin episodio 21 | Pasos: 2000 | Recompensa total: -40.19
+Paso: 42000 | Epsilon: 0.279 | Recompensa episodio: -8.74
+Paso: 43000 | Epsilon: 0.278 | Recompensa episodio: -28.82
+Fin episodio 22 | Pasos: 2000 | Recompensa total: -40.15
+Paso: 44000 | Epsilon: 0.278 | Recompensa episodio: -8.73
+Paso: 45000 | Epsilon: 0.277 | Recompensa episodio: -28.65
+Fin episodio 23 | Pasos: 2000 | Recompensa total: -39.97
+Paso: 46000 | Epsilon: 0.277 | Recompensa episodio: -8.73
+Paso: 47000 | Epsilon: 0.276 | Recompensa episodio: -28.76
+Fin episodio 24 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 48000 | Epsilon: 0.276 | Recompensa episodio: -8.73
+Paso: 49000 | Epsilon: 0.275 | Recompensa episodio: -28.76
+Fin episodio 25 | Pasos: 2000 | Recompensa total: -40.05
+Paso: 50000 | Epsilon: 0.275 | Recompensa episodio: -8.79
+Paso: 51000 | Epsilon: 0.274 | Recompensa episodio: -28.87
+Fin episodio 26 | Pasos: 2000 | Recompensa total: -40.18
+Paso: 52000 | Epsilon: 0.274 | Recompensa episodio: -8.75
+Paso: 53000 | Epsilon: 0.273 | Recompensa episodio: -28.84
+Fin episodio 27 | Pasos: 2000 | Recompensa total: -40.16
+Paso: 54000 | Epsilon: 0.273 | Recompensa episodio: -8.76
+Paso: 55000 | Epsilon: 0.272 | Recompensa episodio: -28.82
+Fin episodio 28 | Pasos: 2000 | Recompensa total: -40.13
+Paso: 56000 | Epsilon: 0.272 | Recompensa episodio: -8.74
+Paso: 57000 | Epsilon: 0.271 | Recompensa episodio: -28.81
+Fin episodio 29 | Pasos: 2000 | Recompensa total: -40.14
+Paso: 58000 | Epsilon: 0.271 | Recompensa episodio: -8.75
+Paso: 59000 | Epsilon: 0.270 | Recompensa episodio: -28.82
+Fin episodio 30 | Pasos: 2000 | Recompensa total: -40.14
+Fin episodio 31 | Pasos: 330 | Recompensa total: -106.82
+Paso: 60000 | Epsilon: 0.270 | Recompensa episodio: -2.10
+Paso: 61000 | Epsilon: 0.269 | Recompensa episodio: -22.11
+Fin episodio 32 | Pasos: 2000 | Recompensa total: -40.06
+Paso: 62000 | Epsilon: 0.269 | Recompensa episodio: -2.11
+Paso: 63000 | Epsilon: 0.268 | Recompensa episodio: -22.19
+Fin episodio 33 | Pasos: 2000 | Recompensa total: -40.11
+Paso: 64000 | Epsilon: 0.268 | Recompensa episodio: -2.12
+Paso: 65000 | Epsilon: 0.267 | Recompensa episodio: -22.18
+Fin episodio 34 | Pasos: 2000 | Recompensa total: -40.10
+Paso: 66000 | Epsilon: 0.267 | Recompensa episodio: -2.14
+Paso: 67000 | Epsilon: 0.266 | Recompensa episodio: -22.21
+Fin episodio 35 | Pasos: 2000 | Recompensa total: -40.16
+Paso: 68000 | Epsilon: 0.266 | Recompensa episodio: -2.11
+Paso: 69000 | Epsilon: 0.265 | Recompensa episodio: -22.18
+Fin episodio 36 | Pasos: 2000 | Recompensa total: -40.15
+Paso: 70000 | Epsilon: 0.265 | Recompensa episodio: -2.11
+Paso: 71000 | Epsilon: 0.265 | Recompensa episodio: -22.17
+Fin episodio 37 | Pasos: 2000 | Recompensa total: -40.10
+Paso: 72000 | Epsilon: 0.264 | Recompensa episodio: -2.12
+Paso: 73000 | Epsilon: 0.264 | Recompensa episodio: -22.17
+Fin episodio 38 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 74000 | Epsilon: 0.263 | Recompensa episodio: -2.13
+Paso: 75000 | Epsilon: 0.263 | Recompensa episodio: -22.15
+Fin episodio 39 | Pasos: 2000 | Recompensa total: -40.00
+Paso: 76000 | Epsilon: 0.262 | Recompensa episodio: -2.14
+Paso: 77000 | Epsilon: 0.262 | Recompensa episodio: -22.15
+Fin episodio 40 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 78000 | Epsilon: 0.261 | Recompensa episodio: -2.15
+Paso: 79000 | Epsilon: 0.261 | Recompensa episodio: -22.13
+Fin episodio 41 | Pasos: 2000 | Recompensa total: -40.08
+Paso: 80000 | Epsilon: 0.260 | Recompensa episodio: -2.15
+Paso: 81000 | Epsilon: 0.260 | Recompensa episodio: -22.22
+Fin episodio 42 | Pasos: 2000 | Recompensa total: -40.17
+Paso: 82000 | Epsilon: 0.259 | Recompensa episodio: -2.15
+Paso: 83000 | Epsilon: 0.259 | Recompensa episodio: -22.19
+Fin episodio 43 | Pasos: 2000 | Recompensa total: -40.13
+Paso: 84000 | Epsilon: 0.258 | Recompensa episodio: -2.10
+Paso: 85000 | Epsilon: 0.258 | Recompensa episodio: -22.20
+Fin episodio 44 | Pasos: 2000 | Recompensa total: -40.16
+Paso: 86000 | Epsilon: 0.257 | Recompensa episodio: -2.12
+Fin episodio 45 | Pasos: 750 | Recompensa total: -115.22
+Paso: 87000 | Epsilon: 0.257 | Recompensa episodio: -7.09
+Paso: 88000 | Epsilon: 0.256 | Recompensa episodio: -27.15
+Fin episodio 46 | Pasos: 2000 | Recompensa total: -39.87
+Paso: 89000 | Epsilon: 0.256 | Recompensa episodio: -6.59
+Paso: 90000 | Epsilon: 0.255 | Recompensa episodio: -26.59
+Fin episodio 47 | Pasos: 2000 | Recompensa total: -39.53
+Fin episodio 48 | Pasos: 131 | Recompensa total: -102.00
+Fin episodio 49 | Pasos: 145 | Recompensa total: -102.25
+Paso: 91000 | Epsilon: 0.255 | Recompensa episodio: -1.57
+Paso: 92000 | Epsilon: 0.254 | Recompensa episodio: -21.41
+Fin episodio 50 | Pasos: 2000 | Recompensa total: -39.85
+Paso: 93000 | Epsilon: 0.254 | Recompensa episodio: -1.27
+Fin episodio 51 | Pasos: 152 | Recompensa total: -102.51
+Paso: 94000 | Epsilon: 0.253 | Recompensa episodio: -18.34
+Paso: 95000 | Epsilon: 0.253 | Recompensa episodio: -38.42
+Fin episodio 52 | Pasos: 2000 | Recompensa total: -39.85
+Paso: 96000 | Epsilon: 0.252 | Recompensa episodio: -18.34
+Paso: 97000 | Epsilon: 0.252 | Recompensa episodio: -38.44
+Fin episodio 53 | Pasos: 2000 | Recompensa total: -39.89
+Paso: 98000 | Epsilon: 0.251 | Recompensa episodio: -18.34
+Paso: 99000 | Epsilon: 0.251 | Recompensa episodio: -38.43
+Fin episodio 54 | Pasos: 2000 | Recompensa total: -39.86
+Paso: 100000 | Epsilon: 0.250 | Recompensa episodio: -18.48
+Fin episodio 55 | Pasos: 1676 | Recompensa total: -133.52
+Fin episodio 56 | Pasos: 95 | Recompensa total: -101.39
+Fin episodio 57 | Pasos: 148 | Recompensa total: -102.45
+Paso: 101000 | Epsilon: 0.249 | Recompensa episodio: -0.17
+Fin episodio 58 | Pasos: 106 | Recompensa total: -101.62
+Paso: 102000 | Epsilon: 0.249 | Recompensa episodio: -17.71
+Paso: 103000 | Epsilon: 0.248 | Recompensa episodio: -37.72
+Fin episodio 59 | Pasos: 2000 | Recompensa total: -39.66
+Paso: 104000 | Epsilon: 0.248 | Recompensa episodio: -17.99
+Paso: 105000 | Epsilon: 0.247 | Recompensa episodio: -37.99
+Fin episodio 60 | Pasos: 2000 | Recompensa total: -39.94
+Fin episodio 61 | Pasos: 113 | Recompensa total: -101.74
+Paso: 106000 | Epsilon: 0.247 | Recompensa episodio: -15.50
+Paso: 107000 | Epsilon: 0.246 | Recompensa episodio: -35.53
+Fin episodio 62 | Pasos: 2000 | Recompensa total: -39.77
+Fin episodio 63 | Pasos: 143 | Recompensa total: -102.22
+Fin episodio 64 | Pasos: 118 | Recompensa total: -101.79
+Paso: 108000 | Epsilon: 0.246 | Recompensa episodio: -10.36
+Paso: 109000 | Epsilon: 0.245 | Recompensa episodio: -30.43
+Fin episodio 65 | Pasos: 2000 | Recompensa total: -39.84
+Fin episodio 66 | Pasos: 83 | Recompensa total: -101.14
+Fin episodio 67 | Pasos: 100 | Recompensa total: -101.41
+Fin episodio 68 | Pasos: 126 | Recompensa total: -101.93
+Fin episodio 69 | Pasos: 92 | Recompensa total: -101.33
+Fin episodio 70 | Pasos: 88 | Recompensa total: -101.24
+Paso: 110000 | Epsilon: 0.245 | Recompensa episodio: -0.61
+Fin episodio 71 | Pasos: 81 | Recompensa total: -101.08
+Fin episodio 72 | Pasos: 96 | Recompensa total: -101.37
+Fin episodio 73 | Pasos: 110 | Recompensa total: -101.64
+Fin episodio 74 | Pasos: 110 | Recompensa total: -101.64
+Fin episodio 75 | Pasos: 176 | Recompensa total: -102.99
+Fin episodio 76 | Pasos: 99 | Recompensa total: -101.49
+Fin episodio 77 | Pasos: 147 | Recompensa total: -102.43
+Paso: 111000 | Epsilon: 0.244 | Recompensa episodio: -4.02
+Paso: 112000 | Epsilon: 0.244 | Recompensa episodio: -24.03
+Fin episodio 78 | Pasos: 2000 | Recompensa total: -39.69
+Paso: 113000 | Epsilon: 0.243 | Recompensa episodio: -4.09
+Paso: 114000 | Epsilon: 0.243 | Recompensa episodio: -24.16
+Fin episodio 79 | Pasos: 2000 | Recompensa total: -39.78
+Paso: 115000 | Epsilon: 0.242 | Recompensa episodio: -4.09
+Paso: 116000 | Epsilon: 0.242 | Recompensa episodio: -24.20
+Fin episodio 80 | Pasos: 2000 | Recompensa total: -39.90
+Fin episodio 81 | Pasos: 120 | Recompensa total: -101.88
+Paso: 117000 | Epsilon: 0.241 | Recompensa episodio: -1.67
+Paso: 118000 | Epsilon: 0.241 | Recompensa episodio: -21.72
+Fin episodio 82 | Pasos: 2000 | Recompensa total: -39.81
+Paso: 119000 | Epsilon: 0.240 | Recompensa episodio: -1.84
+Paso: 120000 | Epsilon: 0.240 | Recompensa episodio: -21.90
+Fin episodio 83 | Pasos: 2000 | Recompensa total: -39.92
+Paso: 121000 | Epsilon: 0.239 | Recompensa episodio: -1.76
+Paso: 122000 | Epsilon: 0.239 | Recompensa episodio: -22.00
+Fin episodio 84 | Pasos: 2000 | Recompensa total: -40.02
+Paso: 123000 | Epsilon: 0.238 | Recompensa episodio: -1.73
+Paso: 124000 | Epsilon: 0.238 | Recompensa episodio: -21.79
+Fin episodio 85 | Pasos: 2000 | Recompensa total: -39.84
+Paso: 125000 | Epsilon: 0.237 | Recompensa episodio: -1.72
+Paso: 126000 | Epsilon: 0.237 | Recompensa episodio: -21.73
+Fin episodio 86 | Pasos: 2000 | Recompensa total: -39.80
+Paso: 127000 | Epsilon: 0.236 | Recompensa episodio: -1.73
+Paso: 128000 | Epsilon: 0.236 | Recompensa episodio: -21.79
+Fin episodio 87 | Pasos: 2000 | Recompensa total: -39.87
+Paso: 129000 | Epsilon: 0.235 | Recompensa episodio: -1.70
+Paso: 130000 | Epsilon: 0.235 | Recompensa episodio: -21.72
+Fin episodio 88 | Pasos: 2000 | Recompensa total: -39.77
+Paso: 131000 | Epsilon: 0.234 | Recompensa episodio: -1.60
+Fin episodio 89 | Pasos: 189 | Recompensa total: -103.16
+Fin episodio 90 | Pasos: 226 | Recompensa total: -103.91
+Fin episodio 91 | Pasos: 131 | Recompensa total: -101.97
+Paso: 132000 | Epsilon: 0.234 | Recompensa episodio: -10.77
+Paso: 133000 | Epsilon: 0.233 | Recompensa episodio: -30.77
+Fin episodio 92 | Pasos: 2000 | Recompensa total: -39.71
+Fin episodio 93 | Pasos: 78 | Recompensa total: -100.98
+Paso: 134000 | Epsilon: 0.233 | Recompensa episodio: -8.97
+Paso: 135000 | Epsilon: 0.232 | Recompensa episodio: -29.04
+Fin episodio 94 | Pasos: 2000 | Recompensa total: -39.54
+Fin episodio 95 | Pasos: 124 | Recompensa total: -101.88
+Paso: 136000 | Epsilon: 0.232 | Recompensa episodio: -6.91
+Paso: 137000 | Epsilon: 0.231 | Recompensa episodio: -26.96
+Fin episodio 96 | Pasos: 2000 | Recompensa total: -39.88
+Paso: 138000 | Epsilon: 0.231 | Recompensa episodio: -6.77
+Paso: 139000 | Epsilon: 0.230 | Recompensa episodio: -26.93
+Fin episodio 97 | Pasos: 2000 | Recompensa total: -39.88
+Paso: 140000 | Epsilon: 0.230 | Recompensa episodio: -6.76
+Paso: 141000 | Epsilon: 0.229 | Recompensa episodio: -26.85
+Fin episodio 98 | Pasos: 2000 | Recompensa total: -39.82
+Fin episodio 99 | Pasos: 153 | Recompensa total: -103.07
+Paso: 142000 | Epsilon: 0.229 | Recompensa episodio: -3.42
+Paso: 143000 | Epsilon: 0.228 | Recompensa episodio: -23.38
+Fin episodio 100 | Pasos: 2000 | Recompensa total: -39.33
+Fin episodio 101 | Pasos: 150 | Recompensa total: -102.93
+Paso: 144000 | Epsilon: 0.228 | Recompensa episodio: -0.78
+Fin episodio 102 | Pasos: 127 | Recompensa total: -101.49
+Fin episodio 103 | Pasos: 138 | Recompensa total: -102.72
+Fin episodio 104 | Pasos: 123 | Recompensa total: -101.43
+Fin episodio 105 | Pasos: 141 | Recompensa total: -102.77
+Fin episodio 106 | Pasos: 217 | Recompensa total: -103.28
+Fin episodio 107 | Pasos: 180 | Recompensa total: -102.55
+Paso: 145000 | Epsilon: 0.227 | Recompensa episodio: -1.79
+Paso: 146000 | Epsilon: 0.227 | Recompensa episodio: -21.60
+Fin episodio 108 | Pasos: 2000 | Recompensa total: -39.18
+Paso: 147000 | Epsilon: 0.226 | Recompensa episodio: -2.44
+Fin episodio 109 | Pasos: 873 | Recompensa total: -117.67
+Paso: 148000 | Epsilon: 0.226 | Recompensa episodio: -4.08
+Paso: 149000 | Epsilon: 0.225 | Recompensa episodio: -24.23
+Fin episodio 110 | Pasos: 2000 | Recompensa total: -39.24
+Paso: 150000 | Epsilon: 0.225 | Recompensa episodio: -4.73
+Paso: 151000 | Epsilon: 0.224 | Recompensa episodio: -24.81
+Fin episodio 111 | Pasos: 2000 | Recompensa total: -39.82
+Fin episodio 112 | Pasos: 134 | Recompensa total: -101.62
+Paso: 152000 | Epsilon: 0.224 | Recompensa episodio: -1.63
+Fin episodio 113 | Pasos: 150 | Recompensa total: -101.99
+Fin episodio 114 | Pasos: 133 | Recompensa total: -101.56
+Fin episodio 115 | Pasos: 147 | Recompensa total: -101.91
+Fin episodio 116 | Pasos: 148 | Recompensa total: -101.88
+Fin episodio 117 | Pasos: 141 | Recompensa total: -101.71
+Fin episodio 118 | Pasos: 128 | Recompensa total: -101.53
+Fin episodio 119 | Pasos: 127 | Recompensa total: -101.43
+Fin episodio 120 | Pasos: 113 | Recompensa total: -101.22
+Paso: 153000 | Epsilon: 0.223 | Recompensa episodio: -0.51
+Fin episodio 121 | Pasos: 120 | Recompensa total: -101.40
+Fin episodio 122 | Pasos: 124 | Recompensa total: -101.37
+Fin episodio 123 | Pasos: 118 | Recompensa total: -101.31
+Fin episodio 124 | Pasos: 117 | Recompensa total: -101.34
+Fin episodio 125 | Pasos: 117 | Recompensa total: -101.39
+Fin episodio 126 | Pasos: 130 | Recompensa total: -101.57
+Fin episodio 127 | Pasos: 123 | Recompensa total: -101.46
+Fin episodio 128 | Pasos: 125 | Recompensa total: -101.52
+Paso: 154000 | Epsilon: 0.223 | Recompensa episodio: -0.80
+Fin episodio 129 | Pasos: 115 | Recompensa total: -101.30
+Fin episodio 130 | Pasos: 117 | Recompensa total: -101.40
+Fin episodio 131 | Pasos: 107 | Recompensa total: -101.10
+Fin episodio 132 | Pasos: 124 | Recompensa total: -101.42
+Fin episodio 133 | Pasos: 127 | Recompensa total: -101.44
+Fin episodio 134 | Pasos: 115 | Recompensa total: -101.27
+Fin episodio 135 | Pasos: 114 | Recompensa total: -101.20
+Fin episodio 136 | Pasos: 108 | Recompensa total: -101.08
+Fin episodio 137 | Pasos: 119 | Recompensa total: -101.36
+Paso: 155000 | Epsilon: 0.222 | Recompensa episodio: -0.19
+Fin episodio 138 | Pasos: 119 | Recompensa total: -101.32
+Fin episodio 139 | Pasos: 153 | Recompensa total: -102.06
+Fin episodio 140 | Pasos: 108 | Recompensa total: -101.19
+Fin episodio 141 | Pasos: 117 | Recompensa total: -101.30
+Fin episodio 142 | Pasos: 113 | Recompensa total: -101.28
+Fin episodio 143 | Pasos: 110 | Recompensa total: -101.17
+Fin episodio 144 | Pasos: 129 | Recompensa total: -101.48
+Fin episodio 145 | Pasos: 121 | Recompensa total: -101.37
+Paso: 156000 | Epsilon: 0.222 | Recompensa episodio: -0.68
+Fin episodio 146 | Pasos: 140 | Recompensa total: -101.75
+Fin episodio 147 | Pasos: 210 | Recompensa total: -103.10
+Paso: 157000 | Epsilon: 0.221 | Recompensa episodio: -12.80
+Paso: 158000 | Epsilon: 0.221 | Recompensa episodio: -32.91
+Fin episodio 148 | Pasos: 2000 | Recompensa total: -39.14
+Paso: 159000 | Epsilon: 0.220 | Recompensa episodio: -13.69
+Paso: 160000 | Epsilon: 0.220 | Recompensa episodio: -33.48
+Fin episodio 149 | Pasos: 2000 | Recompensa total: -39.70
+Paso: 161000 | Epsilon: 0.219 | Recompensa episodio: -12.92
+Paso: 162000 | Epsilon: 0.219 | Recompensa episodio: -33.01
+Fin episodio 150 | Pasos: 2000 | Recompensa total: -39.22
+Fin episodio 151 | Pasos: 219 | Recompensa total: -101.81
+Paso: 163000 | Epsilon: 0.218 | Recompensa episodio: -9.31
+Paso: 164000 | Epsilon: 0.218 | Recompensa episodio: -28.63
+Fin episodio 152 | Pasos: 2000 | Recompensa total: -39.04
+Paso: 165000 | Epsilon: 0.217 | Recompensa episodio: -9.34
+Fin episodio 153 | Pasos: 861 | Recompensa total: -116.04
+Fin episodio 154 | Pasos: 384 | Recompensa total: -106.51
+Paso: 166000 | Epsilon: 0.217 | Recompensa episodio: -3.27
+Paso: 167000 | Epsilon: 0.216 | Recompensa episodio: -23.54
+Fin episodio 155 | Pasos: 2000 | Recompensa total: -39.05
+Paso: 168000 | Epsilon: 0.216 | Recompensa episodio: -3.68
+Paso: 169000 | Epsilon: 0.215 | Recompensa episodio: -23.57
+Fin episodio 156 | Pasos: 2000 | Recompensa total: -39.09
+Paso: 170000 | Epsilon: 0.215 | Recompensa episodio: -3.80
+Paso: 171000 | Epsilon: 0.214 | Recompensa episodio: -23.80
+Fin episodio 157 | Pasos: 2000 | Recompensa total: -39.22
+Fin episodio 158 | Pasos: 163 | Recompensa total: -102.13
+Paso: 172000 | Epsilon: 0.214 | Recompensa episodio: -0.98
+Fin episodio 159 | Pasos: 244 | Recompensa total: -103.73
+Fin episodio 160 | Pasos: 151 | Recompensa total: -101.87
+Paso: 173000 | Epsilon: 0.213 | Recompensa episodio: -12.70
+Paso: 174000 | Epsilon: 0.213 | Recompensa episodio: -32.37
+Fin episodio 161 | Pasos: 2000 | Recompensa total: -39.01
+Fin episodio 162 | Pasos: 538 | Recompensa total: -110.12
+Fin episodio 163 | Pasos: 118 | Recompensa total: -101.75
+Paso: 175000 | Epsilon: 0.212 | Recompensa episodio: -0.23
+Paso: 176000 | Epsilon: 0.212 | Recompensa episodio: -19.79
+Fin episodio 164 | Pasos: 2000 | Recompensa total: -39.63
+Paso: 177000 | Epsilon: 0.211 | Recompensa episodio: -0.24
+Paso: 178000 | Epsilon: 0.211 | Recompensa episodio: -20.00
+Fin episodio 165 | Pasos: 2000 | Recompensa total: -39.67
+Paso: 179000 | Epsilon: 0.210 | Recompensa episodio: -0.24
+Paso: 180000 | Epsilon: 0.210 | Recompensa episodio: -20.08
+Fin episodio 166 | Pasos: 2000 | Recompensa total: -39.87
+Paso: 181000 | Epsilon: 0.209 | Recompensa episodio: -0.22
+Paso: 182000 | Epsilon: 0.209 | Recompensa episodio: -19.97
+Fin episodio 167 | Pasos: 2000 | Recompensa total: -39.79
+Paso: 183000 | Epsilon: 0.208 | Recompensa episodio: -0.24
+Paso: 184000 | Epsilon: 0.208 | Recompensa episodio: -19.95
+Fin episodio 168 | Pasos: 2000 | Recompensa total: -39.80
+Paso: 185000 | Epsilon: 0.207 | Recompensa episodio: -0.24
+Paso: 186000 | Epsilon: 0.207 | Recompensa episodio: -20.12
+Fin episodio 169 | Pasos: 1199 | Recompensa total: -123.86
+Paso: 187000 | Epsilon: 0.206 | Recompensa episodio: -15.84
+Paso: 188000 | Epsilon: 0.206 | Recompensa episodio: -35.92
+Fin episodio 170 | Pasos: 2000 | Recompensa total: -39.67
+Fin episodio 171 | Pasos: 547 | Recompensa total: -110.82
+Paso: 189000 | Epsilon: 0.205 | Recompensa episodio: -5.26
+Paso: 190000 | Epsilon: 0.205 | Recompensa episodio: -24.92
+Fin episodio 172 | Pasos: 2000 | Recompensa total: -39.66
+Paso: 191000 | Epsilon: 0.204 | Recompensa episodio: -5.03
+Paso: 192000 | Epsilon: 0.204 | Recompensa episodio: -25.23
+Fin episodio 173 | Pasos: 2000 | Recompensa total: -39.93
+Paso: 193000 | Epsilon: 0.203 | Recompensa episodio: -5.17
+Paso: 194000 | Epsilon: 0.203 | Recompensa episodio: -25.20
+Fin episodio 174 | Pasos: 2000 | Recompensa total: -39.88
+Paso: 195000 | Epsilon: 0.202 | Recompensa episodio: -4.91
+Fin episodio 175 | Pasos: 312 | Recompensa total: -106.09
+Paso: 196000 | Epsilon: 0.202 | Recompensa episodio: -18.96
+Paso: 197000 | Epsilon: 0.201 | Recompensa episodio: -39.01
+Fin episodio 176 | Pasos: 2000 | Recompensa total: -39.93
+Paso: 198000 | Epsilon: 0.201 | Recompensa episodio: -18.99
+Paso: 199000 | Epsilon: 0.200 | Recompensa episodio: -39.06
+Fin episodio 177 | Pasos: 2000 | Recompensa total: -39.98
+Fin episodio 178 | Pasos: 149 | Recompensa total: -103.07
+Paso: 200000 | Epsilon: 0.200 | Recompensa episodio: -15.71
+Paso: 201000 | Epsilon: 0.199 | Recompensa episodio: -35.77
+Fin episodio 179 | Pasos: 2000 | Recompensa total: -39.68
+Paso: 202000 | Epsilon: 0.199 | Recompensa episodio: -15.71
+Paso: 203000 | Epsilon: 0.198 | Recompensa episodio: -35.78
+Fin episodio 180 | Pasos: 2000 | Recompensa total: -39.69
+Paso: 204000 | Epsilon: 0.198 | Recompensa episodio: -15.90
+Paso: 205000 | Epsilon: 0.198 | Recompensa episodio: -35.96
+Fin episodio 181 | Pasos: 2000 | Recompensa total: -39.88
+Paso: 206000 | Epsilon: 0.197 | Recompensa episodio: -16.00
+Paso: 207000 | Epsilon: 0.197 | Recompensa episodio: -35.98
+Fin episodio 182 | Pasos: 2000 | Recompensa total: -39.90
+Paso: 208000 | Epsilon: 0.196 | Recompensa episodio: -16.00
+Paso: 209000 | Epsilon: 0.196 | Recompensa episodio: -36.00
+Fin episodio 183 | Pasos: 2000 | Recompensa total: -39.90
+Paso: 210000 | Epsilon: 0.195 | Recompensa episodio: -16.17
+Paso: 211000 | Epsilon: 0.195 | Recompensa episodio: -36.14
+Fin episodio 184 | Pasos: 2000 | Recompensa total: -40.06
+Paso: 212000 | Epsilon: 0.194 | Recompensa episodio: -16.09
+Paso: 213000 | Epsilon: 0.194 | Recompensa episodio: -36.13
+Fin episodio 185 | Pasos: 2000 | Recompensa total: -40.00
+Paso: 214000 | Epsilon: 0.193 | Recompensa episodio: -16.09
+Paso: 215000 | Epsilon: 0.193 | Recompensa episodio: -36.12
+Fin episodio 186 | Pasos: 2000 | Recompensa total: -40.01
+Paso: 216000 | Epsilon: 0.192 | Recompensa episodio: -16.13
+Paso: 217000 | Epsilon: 0.192 | Recompensa episodio: -36.12
+Fin episodio 187 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 218000 | Epsilon: 0.191 | Recompensa episodio: -16.13
+Paso: 219000 | Epsilon: 0.191 | Recompensa episodio: -36.09
+Fin episodio 188 | Pasos: 2000 | Recompensa total: -40.02
+Paso: 220000 | Epsilon: 0.190 | Recompensa episodio: -15.68
+Paso: 221000 | Epsilon: 0.190 | Recompensa episodio: -35.88
+Fin episodio 189 | Pasos: 2000 | Recompensa total: -39.79
+Paso: 222000 | Epsilon: 0.189 | Recompensa episodio: -16.11
+Paso: 223000 | Epsilon: 0.189 | Recompensa episodio: -35.68
+Fin episodio 190 | Pasos: 2000 | Recompensa total: -39.60
+Paso: 224000 | Epsilon: 0.188 | Recompensa episodio: -16.14
+Paso: 225000 | Epsilon: 0.188 | Recompensa episodio: -36.15
+Fin episodio 191 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 226000 | Epsilon: 0.187 | Recompensa episodio: -16.11
+Paso: 227000 | Epsilon: 0.186 | Recompensa episodio: -36.10
+Fin episodio 192 | Pasos: 2000 | Recompensa total: -40.02
+Paso: 228000 | Epsilon: 0.186 | Recompensa episodio: -16.13
+Paso: 229000 | Epsilon: 0.185 | Recompensa episodio: -36.13
+Fin episodio 193 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 230000 | Epsilon: 0.185 | Recompensa episodio: -15.72
+Paso: 231000 | Epsilon: 0.184 | Recompensa episodio: -35.82
+Fin episodio 194 | Pasos: 2000 | Recompensa total: -39.71
+Paso: 232000 | Epsilon: 0.184 | Recompensa episodio: -16.00
+Fin episodio 195 | Pasos: 1511 | Recompensa total: -129.18
+Fin episodio 196 | Pasos: 235 | Recompensa total: -104.25
+Paso: 233000 | Epsilon: 0.183 | Recompensa episodio: -0.89
+Paso: 234000 | Epsilon: 0.183 | Recompensa episodio: -20.20
+Fin episodio 197 | Pasos: 2000 | Recompensa total: -39.04
+Paso: 235000 | Epsilon: 0.182 | Recompensa episodio: -0.86
+Paso: 236000 | Epsilon: 0.182 | Recompensa episodio: -20.36
+Fin episodio 198 | Pasos: 2000 | Recompensa total: -39.24
+Paso: 237000 | Epsilon: 0.181 | Recompensa episodio: -0.86
+Fin episodio 199 | Pasos: 159 | Recompensa total: -102.15
+Fin episodio 200 | Pasos: 157 | Recompensa total: -102.11
+Fin episodio 201 | Pasos: 561 | Recompensa total: -111.14
+Paso: 238000 | Epsilon: 0.181 | Recompensa episodio: -3.07
+Paso: 239000 | Epsilon: 0.180 | Recompensa episodio: -23.09
+Fin episodio 202 | Pasos: 2000 | Recompensa total: -39.36
+Fin episodio 203 | Pasos: 150 | Recompensa total: -102.01
+Paso: 240000 | Epsilon: 0.180 | Recompensa episodio: -0.54
+Fin episodio 204 | Pasos: 291 | Recompensa total: -105.34
+Paso: 241000 | Epsilon: 0.179 | Recompensa episodio: -14.08
+Paso: 242000 | Epsilon: 0.179 | Recompensa episodio: -34.27
+Fin episodio 205 | Pasos: 2000 | Recompensa total: -39.45
+Paso: 243000 | Epsilon: 0.178 | Recompensa episodio: -14.47
+Paso: 244000 | Epsilon: 0.178 | Recompensa episodio: -34.47
+Fin episodio 206 | Pasos: 2000 | Recompensa total: -39.64
+Fin episodio 207 | Pasos: 124 | Recompensa total: -101.47
+Fin episodio 208 | Pasos: 143 | Recompensa total: -101.72
+Fin episodio 209 | Pasos: 144 | Recompensa total: -101.86
+Fin episodio 210 | Pasos: 149 | Recompensa total: -101.95
+Fin episodio 211 | Pasos: 156 | Recompensa total: -102.11
+Paso: 245000 | Epsilon: 0.177 | Recompensa episodio: -0.44
+Fin episodio 212 | Pasos: 118 | Recompensa total: -101.34
+Paso: 246000 | Epsilon: 0.177 | Recompensa episodio: -17.18
+Paso: 247000 | Epsilon: 0.176 | Recompensa episodio: -37.26
+Fin episodio 213 | Pasos: 2000 | Recompensa total: -39.13
+Paso: 248000 | Epsilon: 0.176 | Recompensa episodio: -17.43
+Paso: 249000 | Epsilon: 0.175 | Recompensa episodio: -37.48
+Fin episodio 214 | Pasos: 2000 | Recompensa total: -39.34
+Fin episodio 215 | Pasos: 176 | Recompensa total: -102.49
+Fin episodio 216 | Pasos: 128 | Recompensa total: -101.52
+Fin episodio 217 | Pasos: 165 | Recompensa total: -102.23
+Fin episodio 218 | Pasos: 161 | Recompensa total: -102.16
+Paso: 250000 | Epsilon: 0.175 | Recompensa episodio: -5.11
+Fin episodio 219 | Pasos: 378 | Recompensa total: -106.57
+Fin episodio 220 | Pasos: 141 | Recompensa total: -101.75
+Fin episodio 221 | Pasos: 136 | Recompensa total: -101.72
+Fin episodio 222 | Pasos: 170 | Recompensa total: -102.30
+Paso: 251000 | Epsilon: 0.174 | Recompensa episodio: -8.37
+Paso: 252000 | Epsilon: 0.174 | Recompensa episodio: -28.39
+Fin episodio 223 | Pasos: 2000 | Recompensa total: -39.32
+Fin episodio 224 | Pasos: 121 | Recompensa total: -101.39
+Fin episodio 225 | Pasos: 96 | Recompensa total: -101.14
+Fin episodio 226 | Pasos: 177 | Recompensa total: -102.52
+Paso: 253000 | Epsilon: 0.173 | Recompensa episodio: -0.92
+Fin episodio 227 | Pasos: 142 | Recompensa total: -102.10
+Paso: 254000 | Epsilon: 0.173 | Recompensa episodio: -17.48
+Paso: 255000 | Epsilon: 0.172 | Recompensa episodio: -37.49
+Fin episodio 228 | Pasos: 2000 | Recompensa total: -39.17
+Paso: 256000 | Epsilon: 0.172 | Recompensa episodio: -17.50
+Paso: 257000 | Epsilon: 0.171 | Recompensa episodio: -37.61
+Fin episodio 229 | Pasos: 2000 | Recompensa total: -39.30
+Fin episodio 230 | Pasos: 140 | Recompensa total: -101.80
+Paso: 258000 | Epsilon: 0.171 | Recompensa episodio: -15.17
+Paso: 259000 | Epsilon: 0.170 | Recompensa episodio: -35.26
+Fin episodio 231 | Pasos: 2000 | Recompensa total: -39.75
+Paso: 260000 | Epsilon: 0.170 | Recompensa episodio: -14.61
+Paso: 261000 | Epsilon: 0.169 | Recompensa episodio: -34.69
+Fin episodio 232 | Pasos: 2000 | Recompensa total: -39.18
+Fin episodio 233 | Pasos: 196 | Recompensa total: -102.64
+Fin episodio 234 | Pasos: 133 | Recompensa total: -101.42
+Fin episodio 235 | Pasos: 184 | Recompensa total: -102.49
+Fin episodio 236 | Pasos: 251 | Recompensa total: -103.74
+Paso: 262000 | Epsilon: 0.169 | Recompensa episodio: -0.22
+Fin episodio 237 | Pasos: 136 | Recompensa total: -101.59
+Fin episodio 238 | Pasos: 142 | Recompensa total: -101.65
+Fin episodio 239 | Pasos: 210 | Recompensa total: -102.89
+Paso: 263000 | Epsilon: 0.168 | Recompensa episodio: -10.57
+Fin episodio 240 | Pasos: 1256 | Recompensa total: -125.34
+Paso: 264000 | Epsilon: 0.168 | Recompensa episodio: -4.95
+Paso: 265000 | Epsilon: 0.167 | Recompensa episodio: -25.09
+Fin episodio 241 | Pasos: 1928 | Recompensa total: -135.85
+Paso: 266000 | Epsilon: 0.167 | Recompensa episodio: -6.80
+Paso: 267000 | Epsilon: 0.166 | Recompensa episodio: -26.79
+Fin episodio 242 | Pasos: 2000 | Recompensa total: -40.00
+Fin episodio 243 | Pasos: 302 | Recompensa total: -106.26
+Paso: 268000 | Epsilon: 0.166 | Recompensa episodio: -0.63
+Paso: 269000 | Epsilon: 0.165 | Recompensa episodio: -20.78
+Fin episodio 244 | Pasos: 2000 | Recompensa total: -40.08
+Paso: 270000 | Epsilon: 0.165 | Recompensa episodio: -0.63
+Paso: 271000 | Epsilon: 0.164 | Recompensa episodio: -20.85
+Fin episodio 245 | Pasos: 2000 | Recompensa total: -39.95
+Paso: 272000 | Epsilon: 0.164 | Recompensa episodio: -0.61
+Paso: 273000 | Epsilon: 0.163 | Recompensa episodio: -20.60
+Fin episodio 246 | Pasos: 2000 | Recompensa total: -39.89
+Paso: 274000 | Epsilon: 0.163 | Recompensa episodio: -0.63
+Paso: 275000 | Epsilon: 0.162 | Recompensa episodio: -20.70
+Fin episodio 247 | Pasos: 2000 | Recompensa total: -39.96
+Paso: 276000 | Epsilon: 0.162 | Recompensa episodio: -0.62
+Paso: 277000 | Epsilon: 0.161 | Recompensa episodio: -20.71
+Fin episodio 248 | Pasos: 2000 | Recompensa total: -39.98
+Paso: 278000 | Epsilon: 0.161 | Recompensa episodio: -0.63
+Paso: 279000 | Epsilon: 0.160 | Recompensa episodio: -20.67
+Fin episodio 249 | Pasos: 2000 | Recompensa total: -39.94
+Paso: 280000 | Epsilon: 0.160 | Recompensa episodio: -0.63
+Paso: 281000 | Epsilon: 0.159 | Recompensa episodio: -20.75
+Fin episodio 250 | Pasos: 2000 | Recompensa total: -40.02
+Paso: 282000 | Epsilon: 0.159 | Recompensa episodio: -0.63
+Fin episodio 251 | Pasos: 414 | Recompensa total: -108.31
+Paso: 283000 | Epsilon: 0.159 | Recompensa episodio: -12.03
+Paso: 284000 | Epsilon: 0.158 | Recompensa episodio: -32.12
+Fin episodio 252 | Pasos: 2000 | Recompensa total: -39.69
+Fin episodio 253 | Pasos: 228 | Recompensa total: -102.79
+Fin episodio 254 | Pasos: 220 | Recompensa total: -104.42
+Paso: 285000 | Epsilon: 0.158 | Recompensa episodio: -3.33
+Fin episodio 255 | Pasos: 458 | Recompensa total: -108.70
+Fin episodio 256 | Pasos: 102 | Recompensa total: -101.54
+Fin episodio 257 | Pasos: 95 | Recompensa total: -101.40
+Fin episodio 258 | Pasos: 86 | Recompensa total: -101.19
+Fin episodio 259 | Pasos: 86 | Recompensa total: -101.22
+Fin episodio 260 | Pasos: 86 | Recompensa total: -101.20
+Fin episodio 261 | Pasos: 155 | Recompensa total: -101.81
+Fin episodio 262 | Pasos: 85 | Recompensa total: -101.18
+Paso: 286000 | Epsilon: 0.157 | Recompensa episodio: -0.40
+Fin episodio 263 | Pasos: 97 | Recompensa total: -101.43
+Fin episodio 264 | Pasos: 85 | Recompensa total: -101.21
+Fin episodio 265 | Pasos: 501 | Recompensa total: -109.50
+Fin episodio 266 | Pasos: 122 | Recompensa total: -101.92
+Paso: 287000 | Epsilon: 0.157 | Recompensa episodio: -4.36
+Paso: 288000 | Epsilon: 0.156 | Recompensa episodio: -24.27
+Fin episodio 267 | Pasos: 1654 | Recompensa total: -132.38
+Fin episodio 268 | Pasos: 96 | Recompensa total: -101.18
+Fin episodio 269 | Pasos: 129 | Recompensa total: -101.45
+Paso: 289000 | Epsilon: 0.155 | Recompensa episodio: -5.76
+Paso: 290000 | Epsilon: 0.155 | Recompensa episodio: -25.98
+Fin episodio 270 | Pasos: 2000 | Recompensa total: -39.20
+Fin episodio 271 | Pasos: 140 | Recompensa total: -101.71
+Fin episodio 272 | Pasos: 139 | Recompensa total: -101.69
+Paso: 291000 | Epsilon: 0.154 | Recompensa episodio: -0.85
+Fin episodio 273 | Pasos: 136 | Recompensa total: -101.64
+Fin episodio 274 | Pasos: 271 | Recompensa total: -104.34
+Fin episodio 275 | Pasos: 148 | Recompensa total: -101.82
+Fin episodio 276 | Pasos: 146 | Recompensa total: -101.81
+Fin episodio 277 | Pasos: 156 | Recompensa total: -102.04
+Fin episodio 278 | Pasos: 148 | Recompensa total: -101.95
+Paso: 292000 | Epsilon: 0.154 | Recompensa episodio: -0.84
+Fin episodio 279 | Pasos: 153 | Recompensa total: -101.96
+Paso: 293000 | Epsilon: 0.153 | Recompensa episodio: -17.74
+Paso: 294000 | Epsilon: 0.153 | Recompensa episodio: -37.80
+Fin episodio 280 | Pasos: 2000 | Recompensa total: -39.76
+Paso: 295000 | Epsilon: 0.152 | Recompensa episodio: -17.96
+Fin episodio 281 | Pasos: 1200 | Recompensa total: -124.26
+Fin episodio 282 | Pasos: 96 | Recompensa total: -101.38
+Fin episodio 283 | Pasos: 86 | Recompensa total: -101.20
+Fin episodio 284 | Pasos: 224 | Recompensa total: -103.39
+Fin episodio 285 | Pasos: 192 | Recompensa total: -102.69
+Paso: 296000 | Epsilon: 0.152 | Recompensa episodio: -1.24
+Fin episodio 286 | Pasos: 128 | Recompensa total: -101.42
+Fin episodio 287 | Pasos: 158 | Recompensa total: -102.04
+Paso: 297000 | Epsilon: 0.151 | Recompensa episodio: -15.60
+Paso: 298000 | Epsilon: 0.151 | Recompensa episodio: -35.58
+Fin episodio 288 | Pasos: 2000 | Recompensa total: -39.22
+Paso: 299000 | Epsilon: 0.150 | Recompensa episodio: -15.57
+Paso: 300000 | Epsilon: 0.150 | Recompensa episodio: -35.57
+Fin episodio 289 | Pasos: 2000 | Recompensa total: -39.21
+Paso: 301000 | Epsilon: 0.149 | Recompensa episodio: -16.33
+Paso: 302000 | Epsilon: 0.149 | Recompensa episodio: -36.35
+Fin episodio 290 | Pasos: 2000 | Recompensa total: -40.01
+Paso: 303000 | Epsilon: 0.148 | Recompensa episodio: -16.39
+Paso: 304000 | Epsilon: 0.148 | Recompensa episodio: -36.39
+Fin episodio 291 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 305000 | Epsilon: 0.147 | Recompensa episodio: -16.41
+Paso: 306000 | Epsilon: 0.147 | Recompensa episodio: -36.41
+Fin episodio 292 | Pasos: 2000 | Recompensa total: -40.05
+Paso: 307000 | Epsilon: 0.146 | Recompensa episodio: -16.40
+Paso: 308000 | Epsilon: 0.146 | Recompensa episodio: -36.39
+Fin episodio 293 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 309000 | Epsilon: 0.145 | Recompensa episodio: -16.37
+Paso: 310000 | Epsilon: 0.145 | Recompensa episodio: -36.38
+Fin episodio 294 | Pasos: 2000 | Recompensa total: -40.01
+Paso: 311000 | Epsilon: 0.144 | Recompensa episodio: -16.39
+Paso: 312000 | Epsilon: 0.144 | Recompensa episodio: -36.40
+Fin episodio 295 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 313000 | Epsilon: 0.143 | Recompensa episodio: -16.39
+Paso: 314000 | Epsilon: 0.143 | Recompensa episodio: -36.43
+Fin episodio 296 | Pasos: 2000 | Recompensa total: -40.08
+Paso: 315000 | Epsilon: 0.142 | Recompensa episodio: -16.41
+Paso: 316000 | Epsilon: 0.142 | Recompensa episodio: -36.47
+Fin episodio 297 | Pasos: 2000 | Recompensa total: -40.12
+Paso: 317000 | Epsilon: 0.141 | Recompensa episodio: -16.42
+Paso: 318000 | Epsilon: 0.141 | Recompensa episodio: -36.50
+Fin episodio 298 | Pasos: 2000 | Recompensa total: -40.16
+Paso: 319000 | Epsilon: 0.140 | Recompensa episodio: -16.42
+Paso: 320000 | Epsilon: 0.140 | Recompensa episodio: -36.49
+Fin episodio 299 | Pasos: 2000 | Recompensa total: -40.14
+Paso: 321000 | Epsilon: 0.139 | Recompensa episodio: -16.41
+Paso: 322000 | Epsilon: 0.139 | Recompensa episodio: -36.46
+Fin episodio 300 | Pasos: 2000 | Recompensa total: -40.11
+Paso: 323000 | Epsilon: 0.138 | Recompensa episodio: -16.42
+Paso: 324000 | Epsilon: 0.138 | Recompensa episodio: -36.47
+Fin episodio 301 | Pasos: 2000 | Recompensa total: -40.13
+Paso: 325000 | Epsilon: 0.137 | Recompensa episodio: -16.38
+Paso: 326000 | Epsilon: 0.137 | Recompensa episodio: -36.33
+Fin episodio 302 | Pasos: 2000 | Recompensa total: -39.97
+Paso: 327000 | Epsilon: 0.136 | Recompensa episodio: -16.39
+Paso: 328000 | Epsilon: 0.136 | Recompensa episodio: -36.40
+Fin episodio 303 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 329000 | Epsilon: 0.135 | Recompensa episodio: -16.36
+Paso: 330000 | Epsilon: 0.135 | Recompensa episodio: -36.39
+Fin episodio 304 | Pasos: 2000 | Recompensa total: -40.02
+Paso: 331000 | Epsilon: 0.134 | Recompensa episodio: -16.43
+Paso: 332000 | Epsilon: 0.134 | Recompensa episodio: -36.50
+Fin episodio 305 | Pasos: 2000 | Recompensa total: -40.15
+Paso: 333000 | Epsilon: 0.133 | Recompensa episodio: -16.37
+Paso: 334000 | Epsilon: 0.133 | Recompensa episodio: -36.43
+Fin episodio 306 | Pasos: 2000 | Recompensa total: -40.09
+Paso: 335000 | Epsilon: 0.132 | Recompensa episodio: -16.36
+Paso: 336000 | Epsilon: 0.132 | Recompensa episodio: -36.40
+Fin episodio 307 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 337000 | Epsilon: 0.131 | Recompensa episodio: -16.45
+Paso: 338000 | Epsilon: 0.131 | Recompensa episodio: -36.52
+Fin episodio 308 | Pasos: 2000 | Recompensa total: -40.18
+Paso: 339000 | Epsilon: 0.130 | Recompensa episodio: -16.43
+Paso: 340000 | Epsilon: 0.130 | Recompensa episodio: -36.49
+Fin episodio 309 | Pasos: 2000 | Recompensa total: -40.14
+Paso: 341000 | Epsilon: 0.129 | Recompensa episodio: -16.38
+Paso: 342000 | Epsilon: 0.129 | Recompensa episodio: -36.39
+Fin episodio 310 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 343000 | Epsilon: 0.128 | Recompensa episodio: -16.36
+Paso: 344000 | Epsilon: 0.128 | Recompensa episodio: -36.40
+Fin episodio 311 | Pasos: 2000 | Recompensa total: -40.04
+Paso: 345000 | Epsilon: 0.128 | Recompensa episodio: -16.41
+Paso: 346000 | Epsilon: 0.127 | Recompensa episodio: -36.49
+Fin episodio 312 | Pasos: 2000 | Recompensa total: -40.15
+Paso: 347000 | Epsilon: 0.127 | Recompensa episodio: -16.42
+Paso: 348000 | Epsilon: 0.126 | Recompensa episodio: -36.47
+Fin episodio 313 | Pasos: 2000 | Recompensa total: -40.12
+Paso: 349000 | Epsilon: 0.126 | Recompensa episodio: -16.42
+Paso: 350000 | Epsilon: 0.125 | Recompensa episodio: -36.45
+Fin episodio 314 | Pasos: 2000 | Recompensa total: -40.10
+Paso: 351000 | Epsilon: 0.124 | Recompensa episodio: -16.37
+Paso: 352000 | Epsilon: 0.124 | Recompensa episodio: -36.38
+Fin episodio 315 | Pasos: 2000 | Recompensa total: -40.05
+Paso: 353000 | Epsilon: 0.123 | Recompensa episodio: -16.40
+Paso: 354000 | Epsilon: 0.123 | Recompensa episodio: -36.46
+Fin episodio 316 | Pasos: 2000 | Recompensa total: -40.12
+Paso: 355000 | Epsilon: 0.122 | Recompensa episodio: -16.44
+Paso: 356000 | Epsilon: 0.122 | Recompensa episodio: -36.51
+Fin episodio 317 | Pasos: 2000 | Recompensa total: -40.17
+Paso: 357000 | Epsilon: 0.121 | Recompensa episodio: -16.41
+Paso: 358000 | Epsilon: 0.121 | Recompensa episodio: -36.49
+Fin episodio 318 | Pasos: 2000 | Recompensa total: -40.17
+Paso: 359000 | Epsilon: 0.120 | Recompensa episodio: -16.38
+Paso: 360000 | Epsilon: 0.120 | Recompensa episodio: -36.39
+Fin episodio 319 | Pasos: 2000 | Recompensa total: -40.01
+Paso: 361000 | Epsilon: 0.119 | Recompensa episodio: -16.38
+Paso: 362000 | Epsilon: 0.119 | Recompensa episodio: -36.39
+Fin episodio 320 | Pasos: 2000 | Recompensa total: -40.00
+Paso: 363000 | Epsilon: 0.118 | Recompensa episodio: -16.41
+Paso: 364000 | Epsilon: 0.118 | Recompensa episodio: -36.47
+Fin episodio 321 | Pasos: 2000 | Recompensa total: -40.12
+Paso: 365000 | Epsilon: 0.117 | Recompensa episodio: -16.43
+Paso: 366000 | Epsilon: 0.117 | Recompensa episodio: -36.46
+Fin episodio 322 | Pasos: 2000 | Recompensa total: -40.11
+Paso: 367000 | Epsilon: 0.116 | Recompensa episodio: -16.40
+Paso: 368000 | Epsilon: 0.116 | Recompensa episodio: -36.42
+Fin episodio 323 | Pasos: 2000 | Recompensa total: -40.06
+Paso: 369000 | Epsilon: 0.115 | Recompensa episodio: -16.42
+Paso: 370000 | Epsilon: 0.115 | Recompensa episodio: -36.44
+Fin episodio 324 | Pasos: 2000 | Recompensa total: -40.09
+Paso: 371000 | Epsilon: 0.114 | Recompensa episodio: -16.39
+Paso: 372000 | Epsilon: 0.114 | Recompensa episodio: -36.43
+Fin episodio 325 | Pasos: 2000 | Recompensa total: -40.09
+Paso: 373000 | Epsilon: 0.113 | Recompensa episodio: -16.45
+Paso: 374000 | Epsilon: 0.113 | Recompensa episodio: -36.52
+Fin episodio 326 | Pasos: 2000 | Recompensa total: -40.18
+Paso: 375000 | Epsilon: 0.112 | Recompensa episodio: -16.37
+Paso: 376000 | Epsilon: 0.112 | Recompensa episodio: -36.38
+Fin episodio 327 | Pasos: 2000 | Recompensa total: -40.00
+Paso: 377000 | Epsilon: 0.111 | Recompensa episodio: -16.35
+Paso: 378000 | Epsilon: 0.111 | Recompensa episodio: -36.39
+Fin episodio 328 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 379000 | Epsilon: 0.110 | Recompensa episodio: -16.37
+Paso: 380000 | Epsilon: 0.110 | Recompensa episodio: -36.39
+Fin episodio 329 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 381000 | Epsilon: 0.109 | Recompensa episodio: -16.43
+Paso: 382000 | Epsilon: 0.109 | Recompensa episodio: -36.47
+Fin episodio 330 | Pasos: 2000 | Recompensa total: -40.13
+Paso: 383000 | Epsilon: 0.108 | Recompensa episodio: -16.42
+Paso: 384000 | Epsilon: 0.108 | Recompensa episodio: -36.48
+Fin episodio 331 | Pasos: 2000 | Recompensa total: -40.14
+Paso: 385000 | Epsilon: 0.107 | Recompensa episodio: -16.39
+Paso: 386000 | Epsilon: 0.107 | Recompensa episodio: -36.46
+Fin episodio 332 | Pasos: 2000 | Recompensa total: -40.12
+Paso: 387000 | Epsilon: 0.106 | Recompensa episodio: -16.39
+Paso: 388000 | Epsilon: 0.106 | Recompensa episodio: -36.30
+Fin episodio 333 | Pasos: 2000 | Recompensa total: -39.94
+Paso: 389000 | Epsilon: 0.105 | Recompensa episodio: -16.34
+Paso: 390000 | Epsilon: 0.105 | Recompensa episodio: -36.43
+Fin episodio 334 | Pasos: 2000 | Recompensa total: -40.09
+Paso: 391000 | Epsilon: 0.104 | Recompensa episodio: -16.42
+Paso: 392000 | Epsilon: 0.104 | Recompensa episodio: -36.48
+Fin episodio 335 | Pasos: 2000 | Recompensa total: -40.13
+Paso: 393000 | Epsilon: 0.103 | Recompensa episodio: -16.37
+Paso: 394000 | Epsilon: 0.103 | Recompensa episodio: -36.39
+Fin episodio 336 | Pasos: 2000 | Recompensa total: -40.03
+Paso: 395000 | Epsilon: 0.102 | Recompensa episodio: -16.41
+Paso: 396000 | Epsilon: 0.102 | Recompensa episodio: -36.47
+Fin episodio 337 | Pasos: 2000 | Recompensa total: -40.12
+Paso: 397000 | Epsilon: 0.101 | Recompensa episodio: -16.40
+Paso: 398000 | Epsilon: 0.101 | Recompensa episodio: -36.42
+Fin episodio 338 | Pasos: 2000 | Recompensa total: -40.07
+Paso: 399000 | Epsilon: 0.100 | Recompensa episodio: -16.43
+Paso: 400000 | Epsilon: 0.100 | Recompensa episodio: -36.50
+Fin episodio 339 | Pasos: 2000 | Recompensa total: -40.15
+Paso: 401000 | Epsilon: 0.099 | Recompensa episodio: -16.41
+Paso: 402000 | Epsilon: 0.099 | Recompensa episodio: -36.49
+Fin episodio 340 | Pasos: 2000 | Recompensa total: -40.14
+Paso: 403000 | Epsilon: 0.098 | Recompensa episodio: -16.42
+Paso: 404000 | Epsilon: 0.098 | Recompensa episodio: -36.44
+Fin episodio 341 | Pasos: 2000 | Recompensa total: -40.09
+Paso: 405000 | Epsilon: 0.097 | Recompensa episodio: -15.70
+Paso: 406000 | Epsilon: 0.097 | Recompensa episodio: -35.76
+Fin episodio 342 | Pasos: 2000 | Recompensa total: -39.40
+Paso: 407000 | Epsilon: 0.097 | Recompensa episodio: -16.29
+Paso: 408000 | Epsilon: 0.096 | Recompensa episodio: -36.35
+Fin episodio 343 | Pasos: 2000 | Recompensa total: -40.02
+Paso: 409000 | Epsilon: 0.096 | Recompensa episodio: -16.28
+Paso: 410000 | Epsilon: 0.095 | Recompensa episodio: -36.36
+Fin episodio 344 | Pasos: 2000 | Recompensa total: -40.00
+Fin episodio 345 | Pasos: 229 | Recompensa total: -103.46
+Fin episodio 346 | Pasos: 78 | Recompensa total: -101.08
+Fin episodio 347 | Pasos: 122 | Recompensa total: -101.37
+Fin episodio 348 | Pasos: 109 | Recompensa total: -101.13
+Fin episodio 349 | Pasos: 81 | Recompensa total: -101.06
+Fin episodio 350 | Pasos: 91 | Recompensa total: -101.30
+Fin episodio 351 | Pasos: 84 | Recompensa total: -101.14
+Paso: 411000 | Epsilon: 0.095 | Recompensa episodio: -0.42
+Fin episodio 352 | Pasos: 153 | Recompensa total: -101.24
+Fin episodio 353 | Pasos: 83 | Recompensa total: -101.18
+Fin episodio 354 | Pasos: 122 | Recompensa total: -101.33
+Fin episodio 355 | Pasos: 80 | Recompensa total: -101.08
+Fin episodio 356 | Pasos: 79 | Recompensa total: -101.10
+Fin episodio 357 | Pasos: 127 | Recompensa total: -101.30
+Fin episodio 358 | Pasos: 127 | Recompensa total: -101.42
+Fin episodio 359 | Pasos: 130 | Recompensa total: -101.39
+Fin episodio 360 | Pasos: 81 | Recompensa total: -101.16
+Paso: 412000 | Epsilon: 0.094 | Recompensa episodio: -0.68
+Paso: 413000 | Epsilon: 0.093 | Recompensa episodio: -20.50
+Fin episodio 361 | Pasos: 2000 | Recompensa total: -39.78
+Paso: 414000 | Epsilon: 0.093 | Recompensa episodio: -0.69
+Fin episodio 362 | Pasos: 390 | Recompensa total: -107.81
+Fin episodio 363 | Pasos: 144 | Recompensa total: -102.82
+Paso: 415000 | Epsilon: 0.092 | Recompensa episodio: -9.83
+Paso: 416000 | Epsilon: 0.092 | Recompensa episodio: -29.88
+Fin episodio 364 | Pasos: 2000 | Recompensa total: -39.76
+Paso: 417000 | Epsilon: 0.091 | Recompensa episodio: -9.89
+Paso: 418000 | Epsilon: 0.091 | Recompensa episodio: -29.92
+Fin episodio 365 | Pasos: 2000 | Recompensa total: -39.79
+Paso: 419000 | Epsilon: 0.090 | Recompensa episodio: -9.79
+Paso: 420000 | Epsilon: 0.090 | Recompensa episodio: -29.79
+Fin episodio 366 | Pasos: 2000 | Recompensa total: -39.63
+Fin episodio 367 | Pasos: 108 | Recompensa total: -101.10
+Fin episodio 368 | Pasos: 78 | Recompensa total: -101.09
+Fin episodio 369 | Pasos: 114 | Recompensa total: -101.19
+Paso: 421000 | Epsilon: 0.089 | Recompensa episodio: -3.98
+Paso: 422000 | Epsilon: 0.089 | Recompensa episodio: -24.06
+Fin episodio 370 | Pasos: 2000 | Recompensa total: -39.93
+Paso: 423000 | Epsilon: 0.088 | Recompensa episodio: -3.93
+Fin episodio 371 | Pasos: 517 | Recompensa total: -110.31
+Fin episodio 372 | Pasos: 121 | Recompensa total: -102.41
+Fin episodio 373 | Pasos: 90 | Recompensa total: -101.09
+Fin episodio 374 | Pasos: 402 | Recompensa total: -108.03
+Paso: 424000 | Epsilon: 0.088 | Recompensa episodio: -1.35
+Fin episodio 375 | Pasos: 348 | Recompensa total: -106.98
+Fin episodio 376 | Pasos: 128 | Recompensa total: -101.43
+Fin episodio 377 | Pasos: 200 | Recompensa total: -104.02
+Paso: 425000 | Epsilon: 0.087 | Recompensa episodio: -7.49
+Paso: 426000 | Epsilon: 0.087 | Recompensa episodio: -27.68
+Fin episodio 378 | Pasos: 2000 | Recompensa total: -39.70
+Fin episodio 379 | Pasos: 102 | Recompensa total: -101.34
+Paso: 427000 | Epsilon: 0.086 | Recompensa episodio: -5.49
+Paso: 428000 | Epsilon: 0.086 | Recompensa episodio: -25.56
+Fin episodio 380 | Pasos: 2000 | Recompensa total: -39.60
+Paso: 429000 | Epsilon: 0.085 | Recompensa episodio: -5.46
+Paso: 430000 | Epsilon: 0.085 | Recompensa episodio: -25.51
+Fin episodio 381 | Pasos: 2000 | Recompensa total: -39.52
+Paso: 431000 | Epsilon: 0.084 | Recompensa episodio: -5.78
+Paso: 432000 | Epsilon: 0.084 | Recompensa episodio: -25.84
+Fin episodio 382 | Pasos: 2000 | Recompensa total: -39.90
+Paso: 433000 | Epsilon: 0.083 | Recompensa episodio: -5.73
+Paso: 434000 | Epsilon: 0.083 | Recompensa episodio: -25.75
+Fin episodio 383 | Pasos: 2000 | Recompensa total: -39.78
+Fin episodio 384 | Pasos: 145 | Recompensa total: -103.00
+Paso: 435000 | Epsilon: 0.082 | Recompensa episodio: -2.87
+Fin episodio 385 | Pasos: 271 | Recompensa total: -105.53
+Fin episodio 386 | Pasos: 194 | Recompensa total: -104.01
+Fin episodio 387 | Pasos: 393 | Recompensa total: -107.97
+Paso: 436000 | Epsilon: 0.082 | Recompensa episodio: -5.64
+Paso: 437000 | Epsilon: 0.081 | Recompensa episodio: -25.71
+Fin episodio 388 | Pasos: 2000 | Recompensa total: -39.82
+Paso: 438000 | Epsilon: 0.081 | Recompensa episodio: -5.45
+Paso: 439000 | Epsilon: 0.080 | Recompensa episodio: -25.87
+Fin episodio 389 | Pasos: 2000 | Recompensa total: -39.86
+Paso: 440000 | Epsilon: 0.080 | Recompensa episodio: -5.73
+Fin episodio 390 | Pasos: 679 | Recompensa total: -113.69
+Fin episodio 391 | Pasos: 124 | Recompensa total: -102.49
+Paso: 441000 | Epsilon: 0.079 | Recompensa episodio: -9.87
+Paso: 442000 | Epsilon: 0.079 | Recompensa episodio: -29.86
+Fin episodio 392 | Pasos: 2000 | Recompensa total: -39.98
+Paso: 443000 | Epsilon: 0.078 | Recompensa episodio: -9.80
+Paso: 444000 | Epsilon: 0.078 | Recompensa episodio: -29.87
+Fin episodio 393 | Pasos: 2000 | Recompensa total: -39.98
+Paso: 445000 | Epsilon: 0.077 | Recompensa episodio: -9.83
+Paso: 446000 | Epsilon: 0.077 | Recompensa episodio: -29.83
+Fin episodio 394 | Pasos: 2000 | Recompensa total: -39.96
+Paso: 447000 | Epsilon: 0.076 | Recompensa episodio: -9.85
+Paso: 448000 | Epsilon: 0.076 | Recompensa episodio: -29.86
+Fin episodio 395 | Pasos: 2000 | Recompensa total: -39.98
+Paso: 449000 | Epsilon: 0.075 | Recompensa episodio: -9.83
+Paso: 450000 | Epsilon: 0.075 | Recompensa episodio: -29.83
+Fin episodio 396 | Pasos: 2000 | Recompensa total: -39.96
+Paso: 451000 | Epsilon: 0.074 | Recompensa episodio: -9.80
+Paso: 452000 | Epsilon: 0.074 | Recompensa episodio: -29.85
+Fin episodio 397 | Pasos: 2000 | Recompensa total: -39.97
+Fin episodio 398 | Pasos: 161 | Recompensa total: -103.24
+Fin episodio 399 | Pasos: 305 | Recompensa total: -106.07
+Paso: 453000 | Epsilon: 0.073 | Recompensa episodio: -0.47
+Fin episodio 400 | Pasos: 91 | Recompensa total: -101.85
+Fin episodio 401 | Pasos: 101 | Recompensa total: -102.06
+Paso: 454000 | Epsilon: 0.073 | Recompensa episodio: -16.69
+Paso: 455000 | Epsilon: 0.072 | Recompensa episodio: -36.70
+Fin episodio 402 | Pasos: 2000 | Recompensa total: -39.98
+Fin episodio 403 | Pasos: 105 | Recompensa total: -102.11
+Paso: 456000 | Epsilon: 0.072 | Recompensa episodio: -14.60
+Paso: 457000 | Epsilon: 0.071 | Recompensa episodio: -34.60
+Fin episodio 404 | Pasos: 2000 | Recompensa total: -39.98
+Paso: 458000 | Epsilon: 0.071 | Recompensa episodio: -14.60
+Paso: 459000 | Epsilon: 0.070 | Recompensa episodio: -34.60
+Fin episodio 405 | Pasos: 2000 | Recompensa total: -39.97
+Paso: 460000 | Epsilon: 0.070 | Recompensa episodio: -14.58
+Paso: 461000 | Epsilon: 0.069 | Recompensa episodio: -34.59
+Fin episodio 406 | Pasos: 2000 | Recompensa total: -39.97
+Fin episodio 407 | Pasos: 107 | Recompensa total: -102.15
+Fin episodio 408 | Pasos: 107 | Recompensa total: -102.16
+Paso: 462000 | Epsilon: 0.069 | Recompensa episodio: -10.28
+Paso: 463000 | Epsilon: 0.068 | Recompensa episodio: -30.28
+Fin episodio 409 | Pasos: 2000 | Recompensa total: -39.94
+Paso: 464000 | Epsilon: 0.068 | Recompensa episodio: -10.32
+Paso: 465000 | Epsilon: 0.067 | Recompensa episodio: -30.29
+Fin episodio 410 | Pasos: 2000 | Recompensa total: -39.87
+Paso: 466000 | Epsilon: 0.067 | Recompensa episodio: -10.23
+Paso: 467000 | Epsilon: 0.066 | Recompensa episodio: -30.26
+Fin episodio 411 | Pasos: 2000 | Recompensa total: -39.96
+Paso: 468000 | Epsilon: 0.066 | Recompensa episodio: -10.28
+Paso: 469000 | Epsilon: 0.066 | Recompensa episodio: -30.31
+Fin episodio 412 | Pasos: 2000 | Recompensa total: -39.97
+Paso: 470000 | Epsilon: 0.065 | Recompensa episodio: -10.22
+Paso: 471000 | Epsilon: 0.065 | Recompensa episodio: -30.27
+Fin episodio 413 | Pasos: 2000 | Recompensa total: -39.93
+Fin episodio 414 | Pasos: 111 | Recompensa total: -102.20
+Fin episodio 415 | Pasos: 129 | Recompensa total: -102.80
+Fin episodio 416 | Pasos: 120 | Recompensa total: -102.40
+Fin episodio 417 | Pasos: 118 | Recompensa total: -102.38
+Paso: 472000 | Epsilon: 0.064 | Recompensa episodio: -0.63
+Fin episodio 418 | Pasos: 751 | Recompensa total: -115.24
+Paso: 473000 | Epsilon: 0.064 | Recompensa episodio: -5.52
+Paso: 474000 | Epsilon: 0.063 | Recompensa episodio: -25.53
+Fin episodio 419 | Pasos: 2000 | Recompensa total: -39.76
+Paso: 475000 | Epsilon: 0.062 | Recompensa episodio: -5.41
+Fin episodio 420 | Pasos: 1053 | Recompensa total: -121.24
+Paso: 476000 | Epsilon: 0.062 | Recompensa episodio: -3.54
+Paso: 477000 | Epsilon: 0.061 | Recompensa episodio: -23.79
+Fin episodio 421 | Pasos: 1429 | Recompensa total: -125.15
+Fin episodio 422 | Pasos: 243 | Recompensa total: -103.72
+Fin episodio 423 | Pasos: 188 | Recompensa total: -102.63
+Paso: 478000 | Epsilon: 0.061 | Recompensa episodio: -7.09
+Fin episodio 424 | Pasos: 640 | Recompensa total: -113.01
+Fin episodio 425 | Pasos: 286 | Recompensa total: -104.64
+Paso: 479000 | Epsilon: 0.060 | Recompensa episodio: -8.14
+Fin episodio 426 | Pasos: 893 | Recompensa total: -115.40
+Fin episodio 427 | Pasos: 476 | Recompensa total: -108.21
+Paso: 480000 | Epsilon: 0.060 | Recompensa episodio: -1.38
+Paso: 481000 | Epsilon: 0.059 | Recompensa episodio: -20.83
+Fin episodio 428 | Pasos: 2000 | Recompensa total: -39.22
+Paso: 482000 | Epsilon: 0.059 | Recompensa episodio: -1.57
+Paso: 483000 | Epsilon: 0.058 | Recompensa episodio: -20.83
+Fin episodio 429 | Pasos: 2000 | Recompensa total: -39.24
+Paso: 484000 | Epsilon: 0.058 | Recompensa episodio: -1.58
+Paso: 485000 | Epsilon: 0.057 | Recompensa episodio: -20.91
+Fin episodio 430 | Pasos: 1989 | Recompensa total: -139.92
+Paso: 486000 | Epsilon: 0.057 | Recompensa episodio: -1.54
+Paso: 487000 | Epsilon: 0.056 | Recompensa episodio: -21.64
+Fin episodio 431 | Pasos: 2000 | Recompensa total: -39.84
+Paso: 488000 | Epsilon: 0.056 | Recompensa episodio: -1.45
+Paso: 489000 | Epsilon: 0.055 | Recompensa episodio: -21.50
+Fin episodio 432 | Pasos: 2000 | Recompensa total: -39.69
+Paso: 490000 | Epsilon: 0.055 | Recompensa episodio: -1.38
+Fin episodio 433 | Pasos: 164 | Recompensa total: -102.57
+Fin episodio 434 | Pasos: 89 | Recompensa total: -101.23
+Fin episodio 435 | Pasos: 78 | Recompensa total: -101.02
+Fin episodio 436 | Pasos: 80 | Recompensa total: -101.06
+Fin episodio 437 | Pasos: 86 | Recompensa total: -101.19
+Fin episodio 438 | Pasos: 83 | Recompensa total: -101.14
+Fin episodio 439 | Pasos: 87 | Recompensa total: -101.20
+Fin episodio 440 | Pasos: 84 | Recompensa total: -101.15
+Fin episodio 441 | Pasos: 98 | Recompensa total: -101.41
+Paso: 491000 | Epsilon: 0.054 | Recompensa episodio: -3.90
+Paso: 492000 | Epsilon: 0.054 | Recompensa episodio: -24.09
+Fin episodio 442 | Pasos: 1427 | Recompensa total: -126.57
+Fin episodio 443 | Pasos: 301 | Recompensa total: -104.87
+Paso: 493000 | Epsilon: 0.053 | Recompensa episodio: -10.18
+Paso: 494000 | Epsilon: 0.053 | Recompensa episodio: -30.19
+Fin episodio 444 | Pasos: 2000 | Recompensa total: -39.91
+Fin episodio 445 | Pasos: 104 | Recompensa total: -101.33
+Paso: 495000 | Epsilon: 0.052 | Recompensa episodio: -8.09
+Fin episodio 446 | Pasos: 768 | Recompensa total: -114.21
+Fin episodio 447 | Pasos: 125 | Recompensa total: -101.38
+Fin episodio 448 | Pasos: 131 | Recompensa total: -101.50
+Fin episodio 449 | Pasos: 122 | Recompensa total: -101.30
+Fin episodio 450 | Pasos: 128 | Recompensa total: -101.41
+Paso: 496000 | Epsilon: 0.052 | Recompensa episodio: -1.47
+Fin episodio 451 | Pasos: 173 | Recompensa total: -101.56
+Fin episodio 452 | Pasos: 81 | Recompensa total: -101.01
+Fin episodio 453 | Pasos: 104 | Recompensa total: -100.96
+Fin episodio 454 | Pasos: 108 | Recompensa total: -101.01
+Fin episodio 455 | Pasos: 108 | Recompensa total: -101.07
+Fin episodio 456 | Pasos: 106 | Recompensa total: -101.03
+Fin episodio 457 | Pasos: 113 | Recompensa total: -101.11
+Fin episodio 458 | Pasos: 103 | Recompensa total: -100.98
+Fin episodio 459 | Pasos: 108 | Recompensa total: -101.07
+Fin episodio 460 | Pasos: 109 | Recompensa total: -101.09
+Paso: 497000 | Epsilon: 0.051 | Recompensa episodio: -0.39
+Fin episodio 461 | Pasos: 106 | Recompensa total: -101.02
+Fin episodio 462 | Pasos: 121 | Recompensa total: -101.19
+Fin episodio 463 | Pasos: 108 | Recompensa total: -101.03
+Fin episodio 464 | Pasos: 105 | Recompensa total: -101.01
+Fin episodio 465 | Pasos: 120 | Recompensa total: -101.19
+Fin episodio 466 | Pasos: 111 | Recompensa total: -101.11
+Fin episodio 467 | Pasos: 113 | Recompensa total: -101.10
+Fin episodio 468 | Pasos: 109 | Recompensa total: -101.03
+Fin episodio 469 | Pasos: 110 | Recompensa total: -101.06
+Paso: 498000 | Epsilon: 0.051 | Recompensa episodio: -0.35
+Fin episodio 470 | Pasos: 154 | Recompensa total: -101.00
+Fin episodio 471 | Pasos: 111 | Recompensa total: -101.06
+Fin episodio 472 | Pasos: 104 | Recompensa total: -100.95
+Fin episodio 473 | Pasos: 87 | Recompensa total: -101.00
+Fin episodio 474 | Pasos: 106 | Recompensa total: -101.03
+Fin episodio 475 | Pasos: 105 | Recompensa total: -101.01
+Fin episodio 476 | Pasos: 109 | Recompensa total: -101.04
+Fin episodio 477 | Pasos: 107 | Recompensa total: -101.03
+Fin episodio 478 | Pasos: 112 | Recompensa total: -101.09
+Paso: 499000 | Epsilon: 0.050 | Recompensa episodio: -0.42
+Fin episodio 479 | Pasos: 110 | Recompensa total: -101.08
+Fin episodio 480 | Pasos: 110 | Recompensa total: -101.07
+Fin episodio 481 | Pasos: 106 | Recompensa total: -100.97
+Fin episodio 482 | Pasos: 112 | Recompensa total: -101.11
+Fin episodio 483 | Pasos: 116 | Recompensa total: -101.16
+Fin episodio 484 | Pasos: 113 | Recompensa total: -101.11
+Fin episodio 485 | Pasos: 113 | Recompensa total: -101.11
+Fin episodio 486 | Pasos: 114 | Recompensa total: -101.14
+Fin episodio 487 | Pasos: 109 | Recompensa total: -101.06
+Paso: 500000 | Epsilon: 0.050 | Recompensa episodio: -0.38
+[*] Entrenamiento finalizado y modelo guardado en C:\Users\Usuario\Desktop\RaceRL_SI\models\msh_q-learning_tab_reinicio.msh
