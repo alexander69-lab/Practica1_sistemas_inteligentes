@@ -12,25 +12,53 @@ FRECUENCIA_LOG_PASOS = 2000
 MAX_PASOS_POR_EPISODIO = 2000
 
 EPSILON_INICIAL = 0.90
+# Epsilon con el que se guarda el modelo al terminar el entrenamiento (0 = política greedy
+# al evaluar). Para el experimento de "obligar a cometer errores" se puede subir.
+EPSILON_EVALUACION = 0.0
+
+# Guardado del mejor Q (solo algoritmos con "guardar_mejor": True).
+# Durante la segunda parte del entrenamiento se mide el nº de victorias en los últimos
+# VENTANA_MEJOR episodios; se guarda una copia de la tabla Q cada vez que esa cifra mejora y,
+# al terminar, se restaura la mejor. Así el resultado no depende de en qué momento exacto
+# termina el entrenamiento (la política de Q-Learning oscila bastante entre pasos).
+VENTANA_MEJOR = 50
+FRACCION_INICIO_MEJOR = 0.4   # no se guardan copias antes de este % del entrenamiento
+UMBRAL_VICTORIA = 300.0       # recompensa del último paso a partir de la cual se cuenta victoria (+400)
 
 # ------------------------------------------------------------------
 # Hiperparámetros por algoritmo.
-#  - "recompensa": "base" (original) | "tope" (velocidad premiada con tope)
+#  - "recompensa": "base"        -> recompensa original
+#                  "tope"        -> velocidad premiada solo hasta VEL_OBJETIVO
+#                  "tope_parado" -> "tope" + penalización por estar parado
+#                  "tope_lento"  -> "tope" + penalización progresiva por ir lento (0 si |v| >= VEL_LENTA)
 #  - "tipo_epsilon": "potencia"  -> eps_f + (EPSILON_INICIAL-eps_f)*(1-p)^exp   (original)
 #                    "dos_fases" -> baja linealmente de epsilon_inicial a epsilon_final
 #                                   durante 'fraccion_exploracion' del entrenamiento y
 #                                   se mantiene constante el resto
 #  - "alpha_final" (opcional): si existe, alpha baja linealmente de "alpha" a "alpha_final"
-# Los tres algoritmos utilizan la misma recompensa "tope" para
-# que la comparación entre ellos sea justa.
+#
+# SARSA usa "tope"; Q-Learning usa "tope_parado" y Monte Carlo (SARSA(lambda=1)) "tope_lento".
+#  - Q-Learning: sin penalizar el estar parado se observaron episodios que se quedaban quietos
+#    hasta el límite de pasos.
+#  - Monte Carlo: con "tope_parado" aprendía a ir muy despacio y a quedarse parado en un óptimo
+#    local (parado cuesta -1/paso, ~-100 descontado, y chocar -130). Con "tope_lento" se castiga
+#    el ir lento de forma progresiva: parado = -3/paso (peor que chocar, que en modo reinicio
+#    devuelve a la salida) y sin penalización a partir de VEL_LENTA.
+#  - "guardar_mejor": True -> se restaura al final la mejor tabla Q vista durante el entrenamiento.
 # ------------------------------------------------------------------
 CONFIG_ALGORITMOS = {
+    # Q-Learning mejorado. Configuración original (inestable, según el simulador de pruebas):
+    #   alpha 0.15, epsilon_final 0.05, exponente_epsilon 1.3, tipo_epsilon "potencia",
+    #   recompensa "base".
     "Q-Learning": {
-        "alpha": 0.15,
-        "epsilon_final": 0.05,
-        "exponente_epsilon": 1.3,
-        "tipo_epsilon": "potencia",
-        "recompensa": "base",
+        "alpha": 0.30,
+        "alpha_final": 0.02,
+        "epsilon_inicial": 0.50,
+        "epsilon_final": 0.02,
+        "fraccion_exploracion": 0.50,
+        "tipo_epsilon": "dos_fases",
+        "recompensa": "tope_parado",
+        "guardar_mejor": True,
     },
     "SARSA": {
         "alpha": 0.30,
@@ -48,7 +76,7 @@ CONFIG_ALGORITMOS = {
         "epsilon_final": 0.02,
         "fraccion_exploracion": 0.50,
         "tipo_epsilon": "dos_fases",
-        "recompensa": "tope_parado",
+        "recompensa": "tope_lento",
     },
 }
 
@@ -58,6 +86,8 @@ PESO_VELOCIDAD = 0.30
 PENALIZACION_PASO = 0.02
 PENALIZACION_PARADO = 1.0  # solo en "tope_parado"
 VEL_PARADO = 0.5           # |velocidad| por debajo de la cual se considera "parado"
+PENALIZACION_LENTO = 3.0   # solo en "tope_lento": penalización máxima (coche parado)
+VEL_LENTA = 2.0            # a partir de esta |velocidad| ya no hay penalización por ir lento
 
 # Estado auxiliar para medir progreso entre pasos sin tocar environment.py
 _ULTIMA_POS = None
@@ -100,6 +130,13 @@ def _actualizar_epsilon(agente, epsilon):
         policy.set_epsilon(param)
     elif hasattr(policy, "_epsilon"):
         policy._epsilon = param
+
+
+def _tabla_q(agente):
+    """Devuelve el array numpy de la tabla Q del agente (o None si no es accesible)."""
+    q = getattr(agente, "Q", None)
+    tabla = getattr(q, "table", None)
+    return tabla if isinstance(tabla, np.ndarray) else None
 
 
 def _actualizar_alpha(agente, alpha):
@@ -163,7 +200,7 @@ def _recompensa_base(coche, modo_reinicio):
     return float(recompensa)
 
 
-def _recompensa_tope(coche, modo_reinicio, penalizar_parado=False):
+def _recompensa_tope(coche, modo_reinicio, penalizar_parado=False, penalizar_lento=False):
     """Recompensa con tope de velocidad (usada por SARSA y Monte Carlo).
 
     Con la física del entorno el radio de giro no depende de la velocidad, así que
@@ -190,6 +227,9 @@ def _recompensa_tope(coche, modo_reinicio, penalizar_parado=False):
     if penalizar_parado and abs(vel) < VEL_PARADO and not ha_ganado:
         recompensa -= PENALIZACION_PARADO
 
+    if penalizar_lento and not ha_ganado:
+        recompensa -= PENALIZACION_LENTO * max(0.0, 1.0 - abs(vel) / VEL_LENTA)
+
     if ha_ganado:
         recompensa += 400.0
     elif choque:
@@ -199,6 +239,8 @@ def _recompensa_tope(coche, modo_reinicio, penalizar_parado=False):
 
 
 def funcion_recompensa(coche, modo_reinicio):
+    if _RECOMPENSA_ACTIVA == "tope_lento":
+        return _recompensa_tope(coche, modo_reinicio, penalizar_lento=True)
     if _RECOMPENSA_ACTIVA == "tope_parado":
         return _recompensa_tope(coche, modo_reinicio, penalizar_parado=True)
     if _RECOMPENSA_ACTIVA == "tope":
@@ -220,6 +262,11 @@ class LoggerEntrenamiento:
         self.numero_episodio = 0
         self.alpha_dinamico = False
         self.alpha_actual = None
+        self.ventana_victorias = []
+        self.mejor_victorias = 0
+        self.mejor_q = None
+        self.mejor_paso = None
+        self.q_restaurada = False
 
         with open(self.log_file, "a", encoding="utf-8") as f:
             f.write("\n--- Nuevo entrenamiento ---\n")
@@ -235,6 +282,9 @@ class LoggerEntrenamiento:
 
         progreso = min(1.0, self.pasos_totales / max(NUMERO_STEPS, 1))
         epsilon = _calcular_epsilon(cfg, progreso)
+        # En el último paso el agente se guarda con el epsilon de evaluación (greedy por defecto)
+        if self.pasos_totales >= NUMERO_STEPS:
+            epsilon = EPSILON_EVALUACION
         _actualizar_epsilon(self.agente, epsilon)
 
         # Alpha decreciente (solo si la config define alpha_final)
@@ -269,8 +319,45 @@ class LoggerEntrenamiento:
                     f"Recompensa total: {self.recompensa_episodio:.2f}\n"
                 )
 
+            if cfg.get("guardar_mejor"):
+                victoria = bool(absorbing) and float(recompensa) > UMBRAL_VICTORIA
+                self._registrar_episodio(victoria)
+
             self.pasos_episodio = 0
             self.recompensa_episodio = 0.0
+
+        # Al terminar el entrenamiento se deja la mejor tabla Q vista
+        if cfg.get("guardar_mejor") and self.pasos_totales >= NUMERO_STEPS:
+            self._restaurar_mejor()
+
+    def _registrar_episodio(self, victoria):
+        self.ventana_victorias.append(1 if victoria else 0)
+        if len(self.ventana_victorias) > VENTANA_MEJOR:
+            self.ventana_victorias.pop(0)
+        if (
+            self.pasos_totales > FRACCION_INICIO_MEJOR * NUMERO_STEPS
+            and len(self.ventana_victorias) == VENTANA_MEJOR
+            and sum(self.ventana_victorias) > self.mejor_victorias
+        ):
+            tabla = _tabla_q(self.agente)
+            if tabla is not None:
+                self.mejor_victorias = sum(self.ventana_victorias)
+                self.mejor_q = tabla.copy()
+                self.mejor_paso = self.pasos_totales
+
+    def _restaurar_mejor(self):
+        if self.q_restaurada:
+            return
+        self.q_restaurada = True
+        tabla = _tabla_q(self.agente)
+        if self.mejor_q is not None and tabla is not None:
+            tabla[:] = self.mejor_q
+            msg = (f"Restaurada la mejor tabla Q: paso {self.mejor_paso}, "
+                   f"{self.mejor_victorias}/{VENTANA_MEJOR} victorias en la ventana")
+        else:
+            msg = "No se guardó ninguna tabla Q 'mejor' (sin victorias en la ventana); se mantiene la final"
+        with open(self.log_file, "a", encoding="utf-8") as f:
+            f.write(msg + "\n")
 
 
 # ==========================================
@@ -356,9 +443,14 @@ def crear_agente_mushroom(familia, metodo, modelo, mdp):
         agente = SARSA(mdp.info, policy, alpha)
 
     elif metodo == "Monte Carlo":
-        # SARSA(lambda) con lambda=1 utiliza el retorno completo del episodio
-        # mediante trazas de elegibilidad (implementación online permitida).
-        agente = SARSALambda(mdp.info, policy, alpha, 1.0)
+        # SARSA(lambda) con lambda=1: el retorno completo del episodio se propaga mediante
+        # trazas de elegibilidad (implementación online permitida, equivale a SARSA(1)).
+        # Trazas de reemplazo ("replacing"): con trazas acumulativas y lambda=1 el aprendizaje
+        # diverge. Si la versión de MushroomRL no acepta el argumento, se usa el valor por defecto.
+        try:
+            agente = SARSALambda(mdp.info, policy, alpha, 1.0, trace="replacing")
+        except TypeError:
+            agente = SARSALambda(mdp.info, policy, alpha, 1.0)
 
     else:
         return None
